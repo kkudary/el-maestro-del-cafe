@@ -1,0 +1,95 @@
+{
+  "id": "introduccion",
+  "documentId": "el-maestro-del-cafe",
+  "order": 3,
+  "title": "Introducción",
+  "type": "introduction",
+  "sourcePages": [
+    5,
+    6
+  ],
+  "pages": [
+    {
+      "page": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "BIENVENIDA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Introducción El café como conocimiento, experiencia y práctica cotidiana."
+        },
+        {
+          "type": "paragraph",
+          "text": "Introducción Bienvenido a El Maestro del Café Existe algo especial en una buena taza de café. No se trata únicamente de una bebida que nos ayuda a comenzar el día o nos acompaña durante una pausa. El café es un ritual, una experiencia y, para millones de personas alrededor del mundo, un pequeño momento de felicidad que transforma la rutina en un instante para disfrutar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tal vez llegaste hasta este libro porque amas el café y deseas aprender a prepararlo mejor. Quizás te has preguntado por qué el café de una cafetería tiene un aroma más intenso, una textura más cremosa o un sabor más equilibrado que el que preparas en casa. O simplemente quieres descubrir nuevas recetas, conocer ingredientes diferentes y sorprender a tu familia o amigos con bebidas dignas de un barista profesional."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sea cual sea tu motivo, estás en el lugar correcto."
+        },
+        {
+          "type": "paragraph",
+          "text": "La mayoría de las personas cree que para preparar un café extraordinario necesita una máquina costosa, accesorios profesionales o años de experiencia. La realidad es muy diferente. La calidad de una taza de café depende mucho más del conocimiento, la técnica y la atención a los pequeños detalles que del precio del equipo que utilizas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ese es precisamente el propósito de este libro."
+        },
+        {
+          "type": "paragraph",
+          "text": "El Maestro del Café ha sido diseñado para convertirse en una guía completa que te acompañará paso a paso en el fascinante mundo del café. A lo largo de sus páginas descubrirás la historia de esta bebida milenaria, aprenderás a reconocer los diferentes tipos de granos, comprenderás cómo influyen el tueste, la molienda y el agua en el sabor final, conocerás los métodos de preparación más populares y dominarás una amplia colección de recetas para disfrutar en cualquier momento del día."
+        },
+        {
+          "type": "paragraph",
+          "text": "No importa si hoy eres un principiante o si ya tienes experiencia preparando café en casa. Cada capítulo ha sido organizado de forma clara, práctica y progresiva para que puedas avanzar con confianza, aplicando cada concepto desde el primer momento."
+        },
+        {
+          "type": "paragraph",
+          "text": "Además de las recetas, comprenderás el porqué detrás de cada técnica. Esa diferencia es la que te permitirá dejar de seguir instrucciones al azar y comenzar a preparar cada taza con seguridad, entendiendo cómo lograr el equilibrio perfecto entre aroma, cuerpo, sabor y textura."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mientras avances en esta guía descubrirás que preparar un excelente café no es cuestión de suerte, sino de conocimiento. Poco a poco desarrollarás un nuevo nivel de apreciación por"
+        },
+        {
+          "type": "paragraph",
+          "text": "cada taza, aprenderás a identificar ingredientes de calidad y adquirirás habilidades que convertirán un hábito cotidiano en una experiencia mucho más gratificante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Este libro no busca únicamente enseñarte a preparar bebidas deliciosas. También pretende despertar tu curiosidad, ayudarte a experimentar, descubrir nuevos sabores y disfrutar el proceso tanto como el resultado final."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mi recomendación es sencilla: no tengas prisa. Lee cada capítulo con calma, pon en práctica las técnicas, experimenta con las recetas y permite que cada preparación sea una oportunidad para aprender algo nuevo. El"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "verdadero maestro del café no es quien memoriza recetas, sino quien comprende los principios que hay detrás de ellas y los adapta a su propio estilo."
+        },
+        {
+          "type": "paragraph",
+          "text": "A partir de este momento comienza un recorrido que te llevará desde los fundamentos más importantes hasta recetas inspiradas en las mejores cafeterías del mundo. Al finalizar este libro no solo sabrás preparar una gran variedad de bebidas, sino que entenderás el arte y la ciencia que convierten una simple taza de café en una experiencia memorable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ahora es momento de preparar tu bebida favorita, abrir tu mente a nuevos conocimientos y comenzar este viaje."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bienvenido a El Maestro del Café. Tu camino para dominar el arte del café comienza aquí."
+        }
+      ]
+    }
+  ]
+}

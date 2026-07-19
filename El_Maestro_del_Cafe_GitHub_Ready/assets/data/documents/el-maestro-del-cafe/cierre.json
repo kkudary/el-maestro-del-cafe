@@ -1,0 +1,86 @@
+{
+  "id": "cierre",
+  "documentId": "el-maestro-del-cafe",
+  "order": 27,
+  "title": "Ahora eres un Maestro del Café",
+  "type": "conclusion",
+  "sourcePages": [
+    82,
+    82
+  ],
+  "pages": [
+    {
+      "page": 82,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CIERRE"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ahora eres un Maestro del Café El verdadero aprendizaje comienza con la próxima taza."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ahora eres un Maestro del Café El café es mucho más que una bebida."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es historia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es cultura."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es ciencia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es creatividad."
+        },
+        {
+          "type": "paragraph",
+          "text": "A través de este libro aprendiste el camino completo: Desde el origen del grano hasta la preparación de bebidas profesionales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aprendiste: • Cómo elegir café de calidad. • Cómo entender los granos. • Cómo dominar la molienda. • Cómo utilizar correctamente el agua. • Cómo elegir equipos. • Cómo preparar recetas clásicas. • Cómo crear bebidas modernas y gourmet. • Cómo mejorar tus técnicas como barista. • Cómo evitar errores comunes. • Cómo construir tu propia experiencia cafetera en casa. Pero el verdadero aprendizaje comienza ahora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cada taza que prepares será una oportunidad para experimentar, mejorar y descubrir nuevos sabores."
+        },
+        {
+          "type": "paragraph",
+          "text": "No necesitas trabajar en una cafetería para pensar como un barista."
+        },
+        {
+          "type": "paragraph",
+          "text": "Necesitas curiosidad, práctica y pasión."
+        },
+        {
+          "type": "paragraph",
+          "text": "La próxima vez que sostengas una taza de café, recuerda: Dentro de ella existe una historia de agricultores, naturaleza, tiempo y dedicación."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ahora tienes el conocimiento para apreciar esa historia y convertir cada preparación en una experiencia extraordinaria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bienvenido al mundo del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bienvenido a ser..."
+        },
+        {
+          "type": "paragraph",
+          "text": "EL MAESTRO DEL CAFÉ"
+        }
+      ]
+    }
+  ]
+}

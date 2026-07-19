@@ -1,0 +1,34 @@
+{
+  "id": "parte-2",
+  "documentId": "el-maestro-del-cafe",
+  "order": 9,
+  "title": "Parte II: Control de la taza",
+  "type": "part",
+  "sourcePages": [
+    22,
+    22
+  ],
+  "pages": [
+    {
+      "page": 22,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "PARTE II"
+        },
+        {
+          "type": "paragraph",
+          "text": "Control de la taza Las variables, herramientas y técnicas que determinan el resultado."
+        },
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULOS"
+        },
+        {
+          "type": "paragraph",
+          "text": "5-9"
+        }
+      ]
+    }
+  ]
+}

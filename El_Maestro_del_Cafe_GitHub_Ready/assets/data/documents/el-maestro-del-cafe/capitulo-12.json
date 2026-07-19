@@ -1,0 +1,295 @@
+{
+  "id": "capitulo-12",
+  "documentId": "el-maestro-del-cafe",
+  "order": 18,
+  "title": "Capítulo 12. Bebidas virales de café",
+  "type": "chapter",
+  "sourcePages": [
+    51,
+    56
+  ],
+  "pages": [
+    {
+      "page": 51,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Bebidas virales de café 12                   “Una bebida viral también puede ser equilibrada cuando se prepara con intención.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "En este capítulo encontrarás recetas estandarizadas para obtener resultados consistentes. Ajusta el dulzor a tu gusto y recuerda que el tamaño de taza puede cambiar la percepción del equilibrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "CÓMO LEER LAS RECETAS Cada ficha incluye rendimiento, tiempo, dificultad y temperatura, seguida de ingredientes medidos, pasos claros y un ajuste práctico de barista."
+        },
+        {
+          "type": "heading",
+          "text": "12.1 Pistachio Latte Latte cremoso con sabor suave a pistacho."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                     DIFICULTAD                   TEMPERATURA 1 taza de 280 ml                 7 min                      Fácil                        60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 180 ml de leche • 20 g de crema de pistacho PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla el espresso con la crema de pistacho. 02 Texturiza la leche. 03 Vierte la leche lentamente. 04 Integra sin batir en exceso. 05 Decora con pistacho triturado opcional."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Revisa la etiqueta de la crema: algunas contienen mucho azúcar y requieren menor cantidad."
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "12.2 Spanish Latte Espresso, leche y leche condensada con textura sedosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                             TIEMPO                DIFICULTAD                  TEMPERATURA 1 taza de 280 ml                  6 min                 Fácil                       60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 150 ml de leche • 25 ml de leche condensada PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla el espresso con la leche condensada. 02 Texturiza la leche. 03 Vierte sobre la mezcla. 04 Integra suavemente. 05 Sirve caliente o sobre hielo."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Prueba antes de añadir azúcar: la leche condensada ya aporta dulzor suficiente."
+        },
+        {
+          "type": "heading",
+          "text": "12.3 Dalgona Coffee Crema batida de café sobre leche fría o caliente."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                             TIEMPO                DIFICULTAD                  TEMPERATURA 1 vaso de 300 ml                  8 min                 Fácil                       Fría o caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 2 cucharadas de café soluble • 2 cucharadas de azúcar • 2 cucharadas de agua caliente • 180 ml de leche PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Combina café, azúcar y agua. 02 Bate hasta lograr una crema firme y clara. 03 Sirve la leche en un vaso. 04 Coloca la crema encima. 05 Mezcla antes de beber."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La proporción 1:1:1 ayuda a formar una espuma estable."
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "12.4 Tiramisú Latte Latte inspirado en cacao, vainilla y la cremosidad del tiramisú."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                     DIFICULTAD              TEMPERATURA 1 taza de 300 ml                8 min                      Intermedia              60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 170 ml de leche • 15 ml de jarabe de vainilla • 30 ml de crema ligera • Cacao PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla el espresso con la vainilla. 02 Texturiza la leche. 03 Vierte sobre el café. 04 Añade una capa fina de crema ligeramente batida. 05 Termina con cacao tamizado."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Mantén la crema ligera para que la bebida siga siendo un latte y no un postre pesado."
+        },
+        {
+          "type": "heading",
+          "text": "12.5 Brown Sugar Latte Latte con azúcar morena y notas cálidas de canela."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                     DIFICULTAD              TEMPERATURA 1 vaso de 350 ml                6 min                      Fácil                   Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 160 ml de leche • 15 g de azúcar morena • 1 pizca de canela • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Disuelve el azúcar y la canela con el espresso. 02 Llena un vaso con hielo. 03 Añade la leche. 04 Vierte el espresso endulzado. 05 Agita o mezcla antes de servir."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Disolver el azúcar en caliente evita cristales en el fondo."
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "12.6 Dirty Matcha Matcha con leche coronado por espresso para un contraste vegetal y tostado."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                 DIFICULTAD           TEMPERATURA 1 vaso de 350 ml                 8 min                  Intermedia           Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 2 g de matcha • 50 ml de agua a 75-80 °C • 150 ml de leche • 1 espresso • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Tamiza el matcha. 02 Bátelo con el agua hasta eliminar grumos. 03 Sirve hielo y leche en un vaso. 04 Añade el matcha. 05 Corona lentamente con el espresso."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO No uses agua hirviendo para el matcha; puede volverlo más amargo."
+        },
+        {
+          "type": "heading",
+          "text": "12.7 Cookies & Cream Coffee Café frío cremoso con galleta de chocolate."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                 DIFICULTAD           TEMPERATURA 1 vaso de 400 ml                 7 min                  Fácil                Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble frío • 160 ml de leche • 2 galletas de chocolate • 1 taza de hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Reserva un poco de galleta para decorar. 02 Licúa espresso, leche, hielo y galletas. 03 Ajusta la textura con hielo. 04 Sirve en vaso frío. 05 Termina con migas de galleta."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Usa solo dos galletas para mantener el sabor del café presente."
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "12.8 Nutella Coffee Espresso y crema de avellanas en una bebida intensa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                         TIEMPO                   DIFICULTAD                  TEMPERATURA 1 taza de 280 ml              6 min                    Fácil                       60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 20 g de crema de avellanas y cacao • 170 ml de leche PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Coloca la crema de avellanas en la taza. 02 Añade el espresso y mezcla. 03 Texturiza la leche. 04 Vierte hasta integrar. 05 Sirve sin añadir azúcar extra."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La crema contiene frutos secos y azúcar; informa sobre alérgenos cuando la sirvas."
+        },
+        {
+          "type": "heading",
+          "text": "12.9 Biscoff Latte Latte especiado con sabor caramelizado de galleta."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                         TIEMPO                   DIFICULTAD                  TEMPERATURA 1 taza de 300 ml              7 min                    Fácil                       60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 20 g de crema de galleta Biscoff • 180 ml de leche PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla la crema de galleta con el espresso. 02 Texturiza la leche. 03 Vierte lentamente. 04 Integra la bebida. 05 Decora con una pequeña miga de galleta opcional."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Reduce la cantidad de crema si prefieres una bebida menos dulce."
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "12.10 Oreo Coffee Mocha frío con galleta Oreo y textura cremosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                   DIFICULTAD                 TEMPERATURA 1 vaso de 400 ml               7 min                    Fácil                      Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 160 ml de leche • 2 galletas Oreo • 10 ml de salsa de chocolate • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Enfría el espresso unos segundos. 02 Licúa café, leche, galletas, chocolate y hielo. 03 Comprueba la textura. 04 Sirve en un vaso frío. 05 Decora con una pequeña cantidad de galleta."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Más galleta no siempre mejora la receta: busca equilibrio entre café, cacao y crema."
+        }
+      ]
+    }
+  ]
+}

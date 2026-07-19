@@ -1,0 +1,265 @@
+{
+  "id": "capitulo-02",
+  "documentId": "el-maestro-del-cafe",
+  "order": 6,
+  "title": "Capítulo 2. Conociendo el café desde la raíz",
+  "type": "chapter",
+  "sourcePages": [
+    11,
+    14
+  ],
+  "pages": [
+    {
+      "page": 11,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Conociendo el café desde la raíz 2              “Comprender el origen transforma la forma en que eliges, preparas y disfrutas el café.”"
+        },
+        {
+          "type": "heading",
+          "text": "2.1 ¿Qué es realmente el café? Cuando disfrutamos una taza de café, pocas veces pensamos en todo lo que tuvo que suceder antes de ese momento. El café no nace como un polvo, una cápsula o una bebida preparada. El café comienza como una pequeña semilla dentro del fruto de una planta llamada cafeto."
+        },
+        {
+          "type": "paragraph",
+          "text": "El cafeto pertenece al género Coffea, una familia de plantas originaria de regiones tropicales de África. Sus frutos, conocidos como cerezas de café, contienen normalmente dos semillas enfrentadas que, después de un largo proceso, se convierten en los granos que utilizamos para preparar nuestras bebidas favoritas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cada taza de café representa una combinación de naturaleza, agricultura, ciencia y arte."
+        },
+        {
+          "type": "paragraph",
+          "text": "Desde la variedad de la planta hasta el método de preparación final, cada decisión influye en el aroma, sabor y personalidad del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por eso, un verdadero amante del café no solo disfruta la bebida; también aprende a comprender su historia."
+        },
+        {
+          "type": "heading",
+          "text": "2.2 Cómo crece un cafeto El cafeto es una planta delicada que necesita condiciones específicas para desarrollarse correctamente. Aunque existen diferentes especies, la mayoría del café que consumimos proviene de dos principales:"
+        },
+        {
+          "type": "list",
+          "text": "• Coffea Arabica • Coffea Canephora (Robusta) Estas plantas crecen mejor en regiones conocidas como el cinturón del café, una zona ubicada entre los trópicos de Cáncer y Capricornio donde existen condiciones ideales de temperatura, humedad y suelo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los principales factores que influyen en el crecimiento del café son: Altitud La altura donde crece la planta tiene una gran influencia en el sabor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Generalmente, los cafés cultivados en zonas altas desarrollan sabores más complejos debido a que el fruto madura más lentamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto permite que la planta concentre más azúcares y compuestos aromáticos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Clima El cafeto necesita temperaturas moderadas, generalmente entre 15 °C y 24 °C."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los cambios extremos de temperatura pueden afectar la calidad del fruto."
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Suelo Un suelo rico en minerales proporciona nutrientes esenciales para la planta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las características del terreno pueden aportar diferentes notas al café, un fenómeno conocido como influencia del terroir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lluvia y agua El equilibrio de agua es fundamental."
+        },
+        {
+          "type": "paragraph",
+          "text": "Demasiada humedad puede afectar la planta, mientras que la falta de agua puede impedir un desarrollo adecuado del fruto."
+        },
+        {
+          "type": "heading",
+          "text": "2.3 Del árbol a la taza: el viaje del café Antes de convertirse en una bebida, el café pasa por varias etapas. Comprender este proceso te permitirá valorar mucho más cada taza."
+        },
+        {
+          "type": "paragraph",
+          "text": "Etapa 1: Plantación Todo comienza con una semilla seleccionada cuidadosamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los productores eligen plantas saludables para garantizar mejores cosechas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Después de germinar, las pequeñas plantas permanecen en viveros hasta alcanzar la fortaleza necesaria para ser trasladadas al campo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Etapa 2: Crecimiento de la planta Un cafeto puede tardar aproximadamente entre 3 y 4 años en producir sus primeros frutos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando alcanza su madurez, comienza a producir flores blancas con un aroma similar al jazmín."
+        },
+        {
+          "type": "paragraph",
+          "text": "Después de la floración aparecen pequeñas cerezas verdes que lentamente cambian de color hasta alcanzar un tono rojo o amarillo cuando están maduras."
+        },
+        {
+          "type": "paragraph",
+          "text": "Etapa 3: Cosecha La cosecha puede realizarse de diferentes formas: Recolección manual"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los trabajadores seleccionan únicamente los frutos maduros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Este método permite mayor calidad, pero requiere más tiempo y esfuerzo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Recolección mecánica"
+        },
+        {
+          "type": "paragraph",
+          "text": "Se utilizan máquinas para recoger grandes cantidades de frutos rápidamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es más común en plantaciones extensas y puede mezclar frutos maduros e inmaduros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Etapa 4: Procesamiento Después de la cosecha, el fruto debe ser procesado para extraer la semilla."
+        },
+        {
+          "type": "paragraph",
+          "text": "Existen tres métodos principales:"
+        },
+        {
+          "type": "heading",
+          "text": "2.4 Procesamiento del grano Método natural También conocido como proceso seco. En este método, la cereza completa se deja secar al sol antes de retirar la pulpa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características: • Mayor dulzor. • Notas frutales más intensas. • Mayor cuerpo. • Sabores más complejos."
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Es común encontrar este proceso en cafés de Etiopía y Brasil."
+        },
+        {
+          "type": "paragraph",
+          "text": "Método lavado En este proceso se elimina la pulpa antes del secado."
+        },
+        {
+          "type": "paragraph",
+          "text": "El café pasa por una etapa de fermentación controlada y luego se seca."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características: • Mayor limpieza en el sabor. • Acidez más brillante. • Notas más definidas. Muchos cafés de Colombia, Guatemala y Costa Rica utilizan este método."
+        },
+        {
+          "type": "paragraph",
+          "text": "Método Honey Es un proceso intermedio entre natural y lavado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Parte de la pulpa del fruto permanece durante el secado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características: • Dulzor elevado. • Textura más cremosa. • Equilibrio entre acidez y cuerpo. Es muy utilizado en países como Costa Rica."
+        },
+        {
+          "type": "heading",
+          "text": "2.5 El secado y almacenamiento Después del procesamiento, los granos deben reducir su humedad hasta alcanzar niveles adecuados para conservar su calidad. Posteriormente se almacenan como café verde, que es el estado en el que normalmente se comercializa antes del tostado."
+        },
+        {
+          "type": "paragraph",
+          "text": "El almacenamiento correcto es fundamental porque protege los sabores y aromas que posteriormente aparecerán en la taza."
+        },
+        {
+          "type": "heading",
+          "text": "2.6 El tostado: cuando nace el sabor Aunque el grano verde ya contiene todo el potencial del café, todavía no tiene el aroma y sabor que conocemos. El tostado es el proceso donde ocurren transformaciones químicas que desarrollan:"
+        },
+        {
+          "type": "list",
+          "text": "• Aroma. • Color. • Dulzor. • Cuerpo. • Sabores característicos. Durante el tostado ocurren procesos como la reacción de Maillard, responsable de muchos aromas complejos presentes en alimentos tostados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un tostador profesional debe controlar: • Temperatura. • Tiempo. • Velocidad del calentamiento."
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "blocks": [
+        {
+          "type": "list",
+          "text": "• Desarrollo del grano. Pequeños cambios pueden producir perfiles completamente diferentes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ejemplo práctico: por qué dos cafés pueden saber diferente Imagina dos cafés preparados exactamente igual: Misma cafetera."
+        },
+        {
+          "type": "paragraph",
+          "text": "Misma cantidad de agua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Misma temperatura."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pero uno viene de Colombia y otro de Etiopía."
+        },
+        {
+          "type": "paragraph",
+          "text": "El resultado puede ser completamente distinto."
+        },
+        {
+          "type": "paragraph",
+          "text": "El café colombiano podría ofrecer: • Chocolate. • Caramelo. • Nueces."
+        },
+        {
+          "type": "paragraph",
+          "text": "El café etíope podría presentar: • Flores. • Frutas. • Cítricos. La diferencia está en todo el camino que recorrió el grano antes de llegar a tu taza."
+        },
+        {
+          "type": "paragraph",
+          "text": "CONSEJO DEL MAESTRO Busca información sobre: - País de origen."
+        },
+        {
+          "type": "list",
+          "text": "• Región de cultivo. • Tipo de proceso. • Fecha de tostado. • Variedad del grano. Cada dato cuenta una historia y te ayudará a elegir un café que realmente disfrutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lo que aprendiste en este capítulo Al finalizar este capítulo comprendiste: • Qué es realmente el café y de dónde proviene. • Cómo crece un cafeto y qué factores afectan su calidad. • El recorrido del café desde la planta hasta la taza. • Los tres principales métodos de procesamiento. • Por qué el origen y el proceso cambian completamente el sabor. • La importancia de cada etapa antes de preparar una bebida. Ahora que conoces el viaje del café desde su origen, estás listo para descubrir uno de los elementos más importantes: los granos de café y cómo elegir el perfecto para cada preparación."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el próximo capítulo aprenderás a diferenciar las variedades de café, sus características y cómo encontrar el grano ideal para tu paladar."
+        }
+      ]
+    }
+  ]
+}

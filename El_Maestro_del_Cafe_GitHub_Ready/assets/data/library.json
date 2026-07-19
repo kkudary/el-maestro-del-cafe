@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "documents": [
+    {
+      "id": "el-maestro-del-cafe",
+      "role": "primary",
+      "manifest": "assets/data/documents/el-maestro-del-cafe/manifest.json"
+    }
+  ]
+}

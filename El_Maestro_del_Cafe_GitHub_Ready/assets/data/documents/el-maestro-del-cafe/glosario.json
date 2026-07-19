@@ -1,0 +1,110 @@
+{
+  "id": "glosario",
+  "documentId": "el-maestro-del-cafe",
+  "order": 28,
+  "title": "Glosario esencial",
+  "type": "reference",
+  "sourcePages": [
+    83,
+    83
+  ],
+  "pages": [
+    {
+      "page": 83,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ANEXO I"
+        },
+        {
+          "type": "paragraph",
+          "text": "Glosario esencial Veinte términos para comprender mejor el lenguaje del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "TÉRMINO                        DEFINICIÓN"
+        },
+        {
+          "type": "paragraph",
+          "text": "Acidez                         Sensación brillante y viva; no significa necesariamente sabor agrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Arábica                        Especie apreciada por su complejidad aromática y menor cafeína relativa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bloom                          Preinfusión inicial que libera gases del café recién molido."
+        },
+        {
+          "type": "paragraph",
+          "text": "Café de especialidad           Café evaluado por calidad, trazabilidad y ausencia de defectos importantes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Canalización                   Paso desigual del agua a través de zonas débiles del café compactado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cold Brew                      Método de extracción prolongada con agua fría."
+        },
+        {
+          "type": "paragraph",
+          "text": "Crema                          Capa de emulsión y gases que aparece sobre un espresso bien extraído."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuerpo                         Sensación de peso y textura del café en la boca."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dosis                          Cantidad de café seco utilizada en una preparación."
+        },
+        {
+          "type": "paragraph",
+          "text": "Extracción                     Proceso mediante el cual el agua disuelve compuestos del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "Honey                          Proceso en el que parte del mucílago permanece durante el secado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lavado                         Proceso donde la pulpa se retira antes del secado del grano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molienda                       Tamaño de las partículas de café después de moler."
+        },
+        {
+          "type": "paragraph",
+          "text": "Microespuma                    Leche con burbujas microscópicas, textura brillante y uniforme."
+        },
+        {
+          "type": "paragraph",
+          "text": "Natural                        Proceso en el que la cereza completa se seca antes de retirar la pulpa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ratio                          Relación entre la cantidad de café y agua o entre dosis y bebida final."
+        },
+        {
+          "type": "paragraph",
+          "text": "Robusta                        Especie con más cafeína, cuerpo alto y sabor generalmente más intenso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Subextracción                  Extracción insuficiente; suele percibirse débil, ácida o poco dulce."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sobreextracción                Extracción excesiva; suele percibirse amarga, seca o astringente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tueste                         Transformación térmica que desarrolla color, aroma y sabores del grano."
+        }
+      ]
+    }
+  ]
+}

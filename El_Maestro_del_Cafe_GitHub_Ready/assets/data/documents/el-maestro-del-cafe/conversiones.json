@@ -1,0 +1,66 @@
+{
+  "id": "conversiones",
+  "documentId": "el-maestro-del-cafe",
+  "order": 29,
+  "title": "Conversiones rápidas",
+  "type": "reference",
+  "sourcePages": [
+    84,
+    84
+  ],
+  "pages": [
+    {
+      "page": 84,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ANEXO II"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conversiones rápidas Equivalencias útiles para adaptar las recetas."
+        },
+        {
+          "type": "paragraph",
+          "text": "MEDIDA                                             EQUIVALENCIA"
+        },
+        {
+          "type": "paragraph",
+          "text": "1 cucharadita                                      5 ml"
+        },
+        {
+          "type": "paragraph",
+          "text": "1 cucharada                                        15 ml"
+        },
+        {
+          "type": "paragraph",
+          "text": "1 taza                                             240 ml"
+        },
+        {
+          "type": "paragraph",
+          "text": "1 onza líquida                                     29.6 ml"
+        },
+        {
+          "type": "list",
+          "text": "60 °C                                              140 °F"
+        },
+        {
+          "type": "list",
+          "text": "65 °C                                              149 °F"
+        },
+        {
+          "type": "list",
+          "text": "90 °C                                              194 °F"
+        },
+        {
+          "type": "list",
+          "text": "96 °C                                              205 °F"
+        },
+        {
+          "type": "paragraph",
+          "text": "NOTA SOBRE UNIDADES Para obtener resultados consistentes, usa gramos y mililitros siempre que sea posible. Las cucharas y tazas domésticas pueden variar."
+        }
+      ]
+    }
+  ]
+}

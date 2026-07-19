@@ -1,0 +1,128 @@
+{
+  "id": "capitulo-07",
+  "documentId": "el-maestro-del-cafe",
+  "order": 12,
+  "title": "Capítulo 7. Equipos para preparar café",
+  "type": "chapter",
+  "sourcePages": [
+    28,
+    30
+  ],
+  "pages": [
+    {
+      "page": 28,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Equipos para preparar café 7               “El mejor equipo es el que puedes usar con precisión y constancia.”"
+        },
+        {
+          "type": "heading",
+          "text": "7.1 Elegir el equipo correcto Existe una gran variedad de cafeteras y accesorios disponibles. Muchas personas creen que necesitan equipos profesionales para preparar buen café, pero la realidad es que cada método tiene su propia magia."
+        },
+        {
+          "type": "paragraph",
+          "text": "La clave está en elegir el equipo adecuado según: • Tu presupuesto. • Tu tiempo. • Tus gustos. • El tipo de café que disfrutas."
+        },
+        {
+          "type": "heading",
+          "text": "7.2 Cafetera de goteo Es una de las cafeteras más populares del mundo. Funciona haciendo pasar agua caliente lentamente a través del café molido."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ventajas: • Fácil de usar. • Ideal para varias tazas. • Perfecta para uso diario."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideal para: Personas que disfrutan café suave y práctico."
+        },
+        {
+          "type": "heading",
+          "text": "7.3 Prensa francesa Es uno de los métodos manuales más conocidos. El café se mezcla directamente con agua caliente y luego se separa mediante un filtro metálico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características: • Café con mucho cuerpo. • Textura más intensa. • Mayor presencia de aceites naturales. Ideal para quienes disfrutan sabores fuertes."
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "7.4 Cafetera italiana Moka La cafetera Moka es un clásico italiano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Utiliza presión generada por vapor para pasar agua caliente a través del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "Produce un café: • Intenso. • Concentrado. • Aromático. Es una excelente alternativa para quienes buscan una experiencia similar al espresso sin una máquina profesional."
+        },
+        {
+          "type": "heading",
+          "text": "7.5 Máquina de espresso Es el método utilizado en cafeterías profesionales. Permite preparar: • Espresso. • Cappuccino. • Latte. • Mocha."
+        },
+        {
+          "type": "paragraph",
+          "text": "Requiere más práctica porque hay que controlar: • Molienda. • Presión. • Tiempo. • Cantidad."
+        },
+        {
+          "type": "heading",
+          "text": "7.6 AeroPress Es un método moderno, portátil y versátil. Combina características de varios métodos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ventajas: • Fácil de transportar. • Rápido. • Produce café limpio y aromático."
+        },
+        {
+          "type": "heading",
+          "text": "7.7 Chemex Es un método de filtrado elegante. Utiliza filtros especiales más gruesos que producen una taza: • Limpia. • Suave. • Aromática."
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "7.8 V60 Es uno de los métodos favoritos entre los amantes del café de especialidad. Permite controlar: • Velocidad del agua. • Tiempo de extracción. • Intensidad. Requiere práctica, pero ofrece excelentes resultados."
+        },
+        {
+          "type": "heading",
+          "text": "7.9 Cold Brew Es un método donde el café se extrae con agua fría durante varias horas. Resultado: • Menor acidez. • Sabor suave. • Bebida refrescante. Perfecto para bebidas frías."
+        },
+        {
+          "type": "heading",
+          "text": "7.10 Cafeteras de cápsulas Son populares por su comodidad. Ventajas: • Rapidez. • Facilidad. • Variedad de sabores."
+        },
+        {
+          "type": "paragraph",
+          "text": "Desventajas: • Mayor costo por taza. • Menor control sobre la preparación. Cómo elegir tu equipo ideal Si eres principiante: Cafetera de goteo o prensa francesa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si quieres bebidas tipo cafetería: Máquina espresso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si buscas experimentar: V60, Chemex o AeroPress."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si quieres rapidez: Cápsulas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lo que aprendiste en estos capítulos Ahora conoces: • Cómo elegir la molienda correcta. • Por qué el agua cambia completamente el sabor. • Cómo equilibrar café y agua. • Los principales métodos de preparación. • Qué cafetera elegir según tus necesidades. En los próximos capítulos entrarás en una de las partes más emocionantes de El Maestro del Café:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los ingredientes, técnicas de barista y las recetas que transformarán tu cocina en una verdadera cafetería."
+        }
+      ]
+    }
+  ]
+}

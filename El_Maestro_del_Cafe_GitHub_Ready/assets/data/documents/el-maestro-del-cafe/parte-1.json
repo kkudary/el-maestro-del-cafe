@@ -1,0 +1,34 @@
+{
+  "id": "parte-1",
+  "documentId": "el-maestro-del-cafe",
+  "order": 4,
+  "title": "Parte I: Fundamentos del café",
+  "type": "part",
+  "sourcePages": [
+    7,
+    7
+  ],
+  "pages": [
+    {
+      "page": 7,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "PARTE I"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fundamentos del café Del origen del grano al desarrollo de sus sabores."
+        },
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULOS"
+        },
+        {
+          "type": "paragraph",
+          "text": "1-4"
+        }
+      ]
+    }
+  ]
+}

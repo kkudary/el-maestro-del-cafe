@@ -1,0 +1,120 @@
+{
+  "id": "capitulo-04",
+  "documentId": "el-maestro-del-cafe",
+  "order": 8,
+  "title": "Capítulo 4. El tostado del café",
+  "type": "chapter",
+  "sourcePages": [
+    19,
+    21
+  ],
+  "pages": [
+    {
+      "page": 19,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO El tostado del café 4                 “El tostado convierte el potencial del grano en aroma, dulzor y carácter.”"
+        },
+        {
+          "type": "heading",
+          "text": "4.1 ¿Qué sucede durante el tostado? El café verde tiene poco aroma y un sabor muy diferente al que conocemos. Durante el tostado, el calor transforma completamente el grano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ocurren cambios físicos y químicos que desarrollan: • Aroma. • Color. • Dulzor. • Textura. • Complejidad. El tostador debe encontrar el equilibrio perfecto para resaltar las mejores características del café."
+        },
+        {
+          "type": "heading",
+          "text": "4.2 Tueste claro El tueste claro conserva más características originales del grano. Perfil: • Mayor acidez. • Sabores más frutales. • Aromas florales. • Mayor sensación de frescura. Es común en cafés de especialidad donde se busca apreciar el origen del grano."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideal para: • V60. • Chemex. • Métodos filtrados."
+        },
+        {
+          "type": "heading",
+          "text": "4.3 Tueste medio Es uno de los tuestes más populares. Busca equilibrio entre las características del grano y los sabores desarrollados durante el tostado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfil: • Dulzor equilibrado. • Buena intensidad."
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "blocks": [
+        {
+          "type": "list",
+          "text": "• Aroma agradable. • Menor acidez que un tueste claro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideal para: • Espresso. • Cafeteras tradicionales. • Café diario."
+        },
+        {
+          "type": "heading",
+          "text": "4.4 Tueste oscuro El tueste oscuro desarrolla sabores más intensos provenientes del proceso de tostado. Perfil: • Mayor sensación de intensidad. • Menor acidez. • Notas tostadas. • Chocolate amargo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Puede presentar sabores como: • Cacao. • Caramelo oscuro. • Especias. Ideal para personas que disfrutan cafés fuertes."
+        },
+        {
+          "type": "heading",
+          "text": "4.5 Cómo cambia el sabor El mismo grano puede tener perfiles completamente diferentes dependiendo del tostado. Ejemplo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un café colombiano:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tueste claro: • Frutas. • Flores. • Acidez brillante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tueste medio: • Chocolate. • Caramelo. • Equilibrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tueste oscuro: • Chocolate intenso. • Notas tostadas."
+        },
+        {
+          "type": "heading",
+          "text": "4.6 Cómo elegir el tueste correcto Depende de cómo disfrutas tu café. Si agregas leche: Un tueste medio u oscuro suele funcionar mejor porque mantiene su sabor al mezclarse."
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Si tomas café negro: Puedes explorar tuestes claros o medios para descubrir más aromas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si buscas un espresso intenso: Un tueste medio suele ser una excelente elección."
+        },
+        {
+          "type": "paragraph",
+          "text": "Errores comunes al elegir café"
+        },
+        {
+          "type": "list",
+          "text": "• Pensar que más oscuro significa mejor calidad. • Comprar solo por la marca. • Ignorar la fecha de tostado. • No considerar el método de preparación."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lo que aprendiste en este capítulo Ahora sabes: • Diferenciar las principales variedades de café. • Cómo elegir un grano adecuado. • Leer información importante en una bolsa. • Entender qué significa café de especialidad. • Cómo el tostado transforma completamente el sabor. • Elegir un tueste según tus preferencias. En los próximos capítulos aprenderás dos elementos fundamentales que separan un café común de una preparación extraordinaria:"
+        },
+        {
+          "type": "paragraph",
+          "text": "La molienda perfecta y el agua, el ingrediente más olvidado de una gran taza de café."
+        }
+      ]
+    }
+  ]
+}

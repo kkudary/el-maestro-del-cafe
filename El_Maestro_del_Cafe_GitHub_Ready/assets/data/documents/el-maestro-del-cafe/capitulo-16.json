@@ -1,0 +1,463 @@
+{
+  "id": "capitulo-16",
+  "documentId": "el-maestro-del-cafe",
+  "order": 23,
+  "title": "Capítulo 16. Los 50 errores más comunes",
+  "type": "chapter",
+  "sourcePages": [
+    70,
+    75
+  ],
+  "pages": [
+    {
+      "page": 70,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Los 50 errores más comunes 16                     “Dominar el café no es evitar todo error, sino saber reconocerlo y corregirlo.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Este capítulo reúne 50 errores reales organizados por causa. Cada uno incluye el problema que provoca y una solución concreta para corregirlo en la siguiente preparación."
+        },
+        {
+          "type": "paragraph",
+          "text": "MÉTODO DE DIAGNÓSTICO Prueba el café antes de cambiar algo. Identifica el síntoma, modifica una sola variable y registra el resultado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Frescura y materia prima ERROR 01 / Usar café viejo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                          Solución Los aromas ya se han oxidado y la taza resulta plana.             Compra cantidades pequeñas y revisa siempre la fecha de tostado."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 02 / Guardar café molido durante semanas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                          Solución La molienda acelera la pérdida de compuestos aromáticos.          Muele justo antes de preparar o conserva porciones pequeñas en un recipiente hermético."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 03 / Elegir el tueste solo por el color"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                          Solución El color no explica por sí solo origen, frescura ni desarrollo.   Lee la etiqueta completa y elige según método y perfil de sabor."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 04 / Ignorar la fecha de tostado"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                          Solución Un café puede verse perfecto y haber perdido gran parte de        Prefiere bolsas con fecha clara y planifica el consumo. su aroma."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 05 / Comprar más café del que consumes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                          Solución La última parte de la bolsa se prepara con menor frescura.        Calcula tu consumo semanal y compra formatos adecuados."
+        }
+      ]
+    },
+    {
+      "page": 71,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ERROR 06 / Conservar el café junto a calor o luz"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución El calor y la luz aceleran el envejecimiento.                Guarda el café en un lugar fresco, seco y oscuro."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 07 / Dejar granos en la tolva del molinillo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución La tolva expone el café a aire y luz.                        Dosifica solo lo necesario y guarda el resto cerrado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molienda, dosis y preparación ERROR 08 / Usar una molienda incorrecta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución El agua extrae demasiado o demasiado poco.                   Ajusta el tamaño a cada método y al tiempo objetivo."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 09 / Aceptar una molienda inconsistente"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución Partículas muy grandes y muy finas se extraen de forma       Usa un molinillo de muelas y mantenlo limpio. desigual."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 10 / Preparar a ojo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución La receta cambia en cada taza.                               Pesa café y agua con una balanza."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 11 / Cambiar varias variables a la vez"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución No puedes identificar qué ajuste mejoró o empeoró la taza.   Modifica solo molienda, dosis, temperatura o tiempo, una por una."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 12 / No respetar la proporción café-agua"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución La bebida queda débil o excesivamente concentrada.           Empieza con 1:15 a 1:18 en filtrados y ajusta al gusto."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 13 / No registrar la receta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución Es difícil repetir una taza excelente.                       Anota dosis, agua, molienda, tiempo y resultado."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 14 / Distribuir mal el café en el portafiltro"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                     Solución El agua encuentra caminos débiles y crea canalización.       Distribuye de forma uniforme antes de compactar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agua y extracción"
+        }
+      ]
+    },
+    {
+      "page": 72,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ERROR 15 / Usar agua con sabores extraños"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución Cloro o minerales excesivos dominan el café.                   Usa agua filtrada de sabor limpio."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 16 / Verter agua hirviendo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución Puede aumentar amargor y astringencia en ciertos cafés.        Comienza alrededor de 90-96 °C y ajusta según tueste."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 17 / Usar agua demasiado fría"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución La extracción suele quedar débil y ácida.                      Precalienta el agua y controla la temperatura."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 18 / No precalentar el equipo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución La temperatura cae al comenzar la preparación.                 Enjuaga y calienta cafetera, portafiltro y taza."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 19 / Omitir la preinfusión en filtrados"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución Parte del café puede quedar seca y extraerse de manera         Humedece todo el lecho y espera 30-45 segundos. desigual."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 20 / Verter demasiado rápido"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución El tiempo de contacto disminuye y la extracción queda corta.   Usa vertidos controlados y observa el tiempo total."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 21 / Verter siempre en el mismo punto"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución Se forman zonas con extracción desigual.                       Distribuye el agua con movimientos suaves y uniformes."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 22 / Extraer un espresso demasiado rápido"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución La taza suele quedar débil, ácida y sin cuerpo.                Ajusta más fino o revisa la dosis y distribución."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 23 / Extraer un espresso demasiado lento"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución Aumentan amargor y sequedad.                                   Ajusta más grueso y comprueba que no excediste la dosis."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 24 / Ignorar el rendimiento en taza"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                       Solución El tiempo por sí solo no define la receta.                     Pesa la bebida final y usa una relación de extracción."
+        }
+      ]
+    },
+    {
+      "page": 73,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ERROR 25 / No detectar canalización"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución El agua atraviesa zonas débiles del café.                Mejora distribución, nivelación y compactación."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 26 / Dejar café en el borde del portafiltro"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución Puede afectar el sellado y ensuciar el grupo.            Limpia el borde antes de insertar el portafiltro."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 27 / No enjuagar el filtro de papel"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución El papel puede aportar sabor y enfriar el equipo.        Enjuágalo con agua caliente y desecha esa agua."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 28 / Presionar con fuerza la prensa francesa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución Los finos atraviesan el filtro y aumentan la turbidez.   Baja el émbolo lentamente y sin forzar."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 29 / Dejar el café en contacto con los granos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución La extracción continúa dentro de la prensa.              Trasvasa toda la bebida al terminar."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 30 / Filtrar mal el Cold Brew"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución El sedimento produce textura áspera.                     Usa molienda gruesa y filtración lenta en dos etapas si es necesario."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leche y microespuma ERROR 31 / Comenzar con leche tibia"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución Tienes menos tiempo para crear textura antes de          Usa leche y jarra frías. sobrecalentar."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 32 / Elegir leche sin considerar su comportamiento"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución Algunas opciones vegetales se separan o espuman poco.    Prueba versiones barista y ajusta aire y temperatura."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 33 / Incorporar demasiado aire"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                 Solución Aparecen burbujas grandes y espuma seca.                 Añade aire solo al inicio y luego crea un remolino."
+        }
+      ]
+    },
+    {
+      "page": 74,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ERROR 34 / Incorporar muy poco aire"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución La leche queda plana y no permite Latte Art.          Escucha un sonido suave de papel rasgándose durante los primeros segundos."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 35 / Sobrecalentar la leche"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución Pierde dulzor y desarrolla sabores cocidos.           Detén el vapor cerca de 60-65 °C."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 36 / No purgar la lanza antes de usar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución El agua condensada entra en la leche.                 Purga brevemente antes de colocar la jarra."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 37 / No limpiar la lanza al terminar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución La leche seca es antihigiénica y obstruye el vapor.   Limpia y purga inmediatamente después de cada uso."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 38 / No eliminar burbujas visibles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución La textura se ve irregular.                           Golpea suavemente la jarra y gírala hasta integrar."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 39 / Esperar demasiado para verter"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución La espuma se separa de la leche líquida.              Vierte justo después de texturizar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Equipo, limpieza y servicio ERROR 40 / Usar equipo con aceites viejos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución Los residuos aportan sabores rancios.                 Limpia piezas, jarras y filtros con frecuencia."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 41 / Ignorar la retención del molinillo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución Café viejo se mezcla con la dosis nueva.              Purga una pequeña cantidad cuando cambies molienda o café."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 42 / Olvidar tarar la balanza"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                              Solución La dosis y el rendimiento quedan incorrectos.         Pon a cero cada recipiente antes de pesar."
+        }
+      ]
+    },
+    {
+      "page": 75,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ERROR 43 / Compactar inclinado"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución El agua encuentra un lado más fácil para pasar.               Mantén el tamper nivelado y aplica presión estable."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 44 / Servir en una taza fría"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución La bebida pierde temperatura rápidamente.                     Precalienta la taza en bebidas calientes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabor, presentación y aprendizaje ERROR 45 / Agregar demasiados jarabes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución El dulzor esconde el café.                                    Empieza con poca cantidad y aumenta solo después de probar."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 46 / Endulzar antes de probar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución Pierdes la oportunidad de evaluar el equilibrio real.         Prueba primero y ajusta después."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 47 / Usar hielo pequeño o derretido"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución La bebida se diluye demasiado rápido.                         Usa hielo fresco y cubos grandes."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 48 / Descuidar leche y jarabes abiertos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución Pierden calidad y pueden representar un riesgo alimentario.   Refrigera, etiqueta y respeta las fechas de consumo."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 49 / Ignorar tiempo y rendimiento"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución No existe una referencia para corregir la receta.             Controla al menos dosis, tiempo y bebida final."
+        },
+        {
+          "type": "paragraph",
+          "text": "ERROR 50 / No experimentar ni practicar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Problema                                                      Solución La técnica se estanca y los errores se repiten.               Prueba cambios pequeños, toma notas y compara resultados."
+        },
+        {
+          "type": "paragraph",
+          "text": "RESULTADO Cuando sabes reconocer estos 50 errores, dejas de depender de la suerte y comienzas a preparar café con un proceso repetible."
+        }
+      ]
+    }
+  ]
+}

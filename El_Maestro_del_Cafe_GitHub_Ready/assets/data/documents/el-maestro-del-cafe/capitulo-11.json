@@ -1,0 +1,295 @@
+{
+  "id": "capitulo-11",
+  "documentId": "el-maestro-del-cafe",
+  "order": 17,
+  "title": "Capítulo 11. Recetas frías de café",
+  "type": "chapter",
+  "sourcePages": [
+    45,
+    50
+  ],
+  "pages": [
+    {
+      "page": 45,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Recetas frías de café 11                    “El café frío exige la misma precisión, pero abre un mundo diferente de texturas.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "En este capítulo encontrarás recetas estandarizadas para obtener resultados consistentes. Ajusta el dulzor a tu gusto y recuerda que el tamaño de taza puede cambiar la percepción del equilibrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "CÓMO LEER LAS RECETAS Cada ficha incluye rendimiento, tiempo, dificultad y temperatura, seguida de ingredientes medidos, pasos claros y un ajuste práctico de barista."
+        },
+        {
+          "type": "heading",
+          "text": "11.1 Iced Latte Espresso, leche fría y hielo en una bebida suave y refrescante."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                        DIFICULTAD                    TEMPERATURA 1 vaso de 350 ml                5 min                         Fácil                         Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 180 ml de leche fría • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Llena el vaso con hielo. 02 Añade la leche fría. 03 Prepara el espresso. 04 Vierte el espresso lentamente sobre la leche. 05 Mezcla y sirve."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Deja reposar el espresso solo unos segundos; demasiado tiempo reduce sus aromas."
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "11.2 Iced Americano Una bebida limpia, ligera e intensa con muy pocas calorías."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                    DIFICULTAD   TEMPERATURA 1 vaso de 300 ml                 4 min                     Fácil        Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 150 ml de agua fría • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Llena el vaso con hielo. 02 Añade el agua fría. 03 Prepara el espresso doble. 04 Viértelo sobre el agua. 05 Mezcla suavemente."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Usa cubos grandes para reducir la dilución."
+        },
+        {
+          "type": "heading",
+          "text": "11.3 Cold Brew Extracción en frío, dulce y de baja percepción de acidez."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                    DIFICULTAD   TEMPERATURA 4 porciones                      12-16 h                   Fácil        Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 100 g de café molido grueso • 800 ml de agua filtrada fría PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Combina café y agua en un recipiente. 02 Mezcla hasta humedecer todo el café. 03 Refrigera entre 12 y 16 horas. 04 Filtra lentamente sin presionar los sólidos. 05 Sirve sobre hielo y diluye al gusto."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Una molienda demasiado fina produce sedimento y sabores ásperos."
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "11.4 Frappé de café Bebida licuada, cremosa y con textura de hielo fino."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                         TIEMPO                        DIFICULTAD    TEMPERATURA 1 vaso de 400 ml              6 min                         Fácil         Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble frío • 120 ml de leche • 1 taza de hielo • 15 ml de jarabe simple PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Coloca todos los ingredientes en la licuadora. 02 Licúa hasta obtener textura uniforme. 03 Ajusta con más hielo si está líquido. 04 Sirve en un vaso frío. 05 Decora solo si lo deseas."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Demasiado jarabe oculta el café; comienza con poco y prueba."
+        },
+        {
+          "type": "heading",
+          "text": "11.5 Mocha helado Chocolate, espresso y leche fría con equilibrio de postre."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                         TIEMPO                        DIFICULTAD    TEMPERATURA 1 vaso de 350 ml              6 min                         Fácil         Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 20 ml de salsa de chocolate • 160 ml de leche fría • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla el espresso caliente con el chocolate. 02 Llena el vaso con hielo. 03 Añade la leche. 04 Vierte la mezcla de café y chocolate. 05 Integra y sirve."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Disolver el chocolate con el espresso evita grumos en la bebida fría."
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "11.6 Caramel Latte frío Latte frío con dulzor tostado de caramelo."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                   DIFICULTAD                  TEMPERATURA 1 vaso de 350 ml                5 min                    Fácil                       Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 160 ml de leche fría • 15 ml de jarabe de caramelo • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla el espresso con el caramelo. 02 Llena el vaso con hielo. 03 Añade la leche. 04 Vierte el espresso endulzado. 05 Mezcla y prueba."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Una pizca mínima de sal puede hacer que el caramelo se perciba más complejo."
+        },
+        {
+          "type": "heading",
+          "text": "11.7 Vanilla Latte frío Una bebida aromática y fácil de personalizar."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                   DIFICULTAD                  TEMPERATURA 1 vaso de 350 ml                5 min                    Fácil                       Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 160 ml de leche fría • 15 ml de jarabe de vainilla • Hielo PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Llena el vaso con hielo. 02 Añade la vainilla. 03 Incorpora la leche. 04 Vierte el espresso doble. 05 Mezcla bien antes de servir."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La vainilla real o un jarabe de buena calidad aporta aroma sin sabor artificial dominante."
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "11.8 Café con helado Café frío convertido en un postre sencillo y cremoso."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                     DIFICULTAD               TEMPERATURA 1 porción                       5 min                      Fácil                    Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 120 ml de café frío • 1 bola de helado • Hielo opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Enfría previamente el café. 02 Coloca el helado en un vaso. 03 Añade el café frío alrededor. 04 Agrega hielo si deseas una bebida más larga. 05 Sirve inmediatamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Elige un café con notas de chocolate o frutos secos para combinar con vainilla."
+        },
+        {
+          "type": "heading",
+          "text": "11.9 Café tónico Espresso, agua tónica y cítricos en una bebida brillante."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                     DIFICULTAD               TEMPERATURA 1 vaso de 300 ml                5 min                      Fácil                    Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 150 ml de agua tónica • Hielo • Cáscara de naranja PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Llena el vaso con hielo. 02 Añade el agua tónica. 03 Prepara el espresso. 04 Viértelo lentamente para crear capas. 05 Perfuma con cáscara de naranja."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Vierte lentamente para controlar la espuma que produce el contacto con la tónica."
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "11.10 Café de coco Bebida tropical con espresso y leche de coco."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                         TIEMPO                     DIFICULTAD                  TEMPERATURA 1 vaso de 350 ml              6 min                      Fácil                       Fría"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 160 ml de leche de coco fría • Hielo • 10 ml de jarabe simple opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Llena el vaso con hielo. 02 Añade la leche de coco. 03 Endulza solo si es necesario. 04 Vierte el espresso doble. 05 Mezcla y sirve."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Agita la leche de coco antes de usarla para integrar su grasa y lograr mejor textura."
+        }
+      ]
+    }
+  ]
+}

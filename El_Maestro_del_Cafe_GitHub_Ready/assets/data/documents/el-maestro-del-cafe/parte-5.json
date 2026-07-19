@@ -1,0 +1,34 @@
+{
+  "id": "parte-5",
+  "documentId": "el-maestro-del-cafe",
+  "order": 24,
+  "title": "Parte V: Café en casa",
+  "type": "part",
+  "sourcePages": [
+    76,
+    76
+  ],
+  "pages": [
+    {
+      "page": 76,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "PARTE V"
+        },
+        {
+          "type": "paragraph",
+          "text": "Café en casa Cómo crear tu espacio y disfrutar calidad con un presupuesto inteligente."
+        },
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULOS"
+        },
+        {
+          "type": "list",
+          "text": "17 - 18"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "capitulo-03",
+  "documentId": "el-maestro-del-cafe",
+  "order": 7,
+  "title": "Capítulo 3. Los granos de café",
+  "type": "chapter",
+  "sourcePages": [
+    15,
+    18
+  ],
+  "pages": [
+    {
+      "page": 15,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Los granos de café 3              “El grano correcto es el primer paso hacia una taza extraordinaria.”"
+        },
+        {
+          "type": "heading",
+          "text": "3.1 La importancia del grano de café Muchas personas creen que preparar un buen café depende únicamente de la cafetera o de la receta utilizada. Aunque estos elementos son importantes, existe un factor que tiene una influencia enorme: el grano de café. El grano es el resultado final de una larga cadena de procesos: cultivo, clima, cosecha, procesamiento y tostado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cada variedad tiene características únicas que determinan: • Aroma. • Intensidad. • Acidez. • Dulzor. • Cuerpo. • Notas de sabor. Aprender a elegir un buen grano es uno de los primeros pasos para convertirse en un verdadero conocedor del café."
+        },
+        {
+          "type": "heading",
+          "text": "3.2 Café Arábica El Coffea Arabica es la especie de café más apreciada en el mundo. Representa aproximadamente una gran parte de la producción mundial y es conocido por ofrecer una experiencia más compleja y elegante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características principales: • Sabor más suave. • Mayor variedad de aromas. • Menor cantidad de cafeína. • Acidez más agradable. • Mayor dulzor natural."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sus notas pueden recordar: • Chocolate."
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "blocks": [
+        {
+          "type": "list",
+          "text": "• Caramelo. • Frutas. • Flores. • Nueces. Normalmente crece en zonas de mayor altitud, donde las condiciones permiten una maduración más lenta del fruto."
+        },
+        {
+          "type": "heading",
+          "text": "3.3 Café Robusta El Coffea Canephora, conocido popularmente como Robusta, es una variedad más resistente. Su nombre viene de su capacidad para adaptarse a diferentes condiciones climáticas y resistir ciertas enfermedades."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características principales: • Mayor concentración de cafeína. • Sabor más fuerte. • Mayor amargor. • Más cuerpo. • Mayor producción de crema en espresso. Es utilizado frecuentemente en mezclas comerciales y algunos espressos italianos tradicionales."
+        },
+        {
+          "type": "heading",
+          "text": "3.4 Liberica y Excelsa Aunque son menos conocidas, existen otras especies interesantes. Café Liberica Tiene granos más grandes y una personalidad muy particular."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sus sabores pueden incluir: • Frutas tropicales. • Especias. • Notas ahumadas. Es una variedad poco común, principalmente cultivada en algunas regiones de Asia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Café Excelsa Durante mucho tiempo fue considerada una especie independiente, aunque actualmente se clasifica dentro de Liberica."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiene sabores complejos y puede aportar características únicas a ciertas mezclas."
+        },
+        {
+          "type": "heading",
+          "text": "3.5 Cómo elegir el mejor grano de café Para elegir un café de calidad debes prestar atención a varios aspectos. 1. Fecha de tostado El café es un producto fresco."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un café recién tostado conserva mejor sus aromas y sabores."
+        },
+        {
+          "type": "paragraph",
+          "text": "Idealmente busca información sobre cuándo fue tostado."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Café en grano entero Siempre que sea posible, compra café en grano y muélelo justo antes de prepararlo."
+        },
+        {
+          "type": "paragraph",
+          "text": "La molienda acelera la pérdida de aromas."
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "3. Origen El país y región de cultivo pueden darte pistas sobre el perfil de sabor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ejemplos:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Colombia: • Chocolate. • Caramelo. • Frutos secos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Etiopía: • Flores. • Frutas. • Cítricos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brasil: • Chocolate. • Nueces. • Baja acidez. 4. Tipo de tueste El tueste influye directamente en la experiencia final."
+        },
+        {
+          "type": "paragraph",
+          "text": "Más adelante aprenderás cómo elegirlo correctamente."
+        },
+        {
+          "type": "heading",
+          "text": "3.6 Cómo leer una bolsa de café Una bolsa de café puede darte información muy valiosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Busca: País de origen"
+        },
+        {
+          "type": "paragraph",
+          "text": "Indica dónde fue cultivado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Región Puede ofrecer información más específica sobre sus características."
+        },
+        {
+          "type": "paragraph",
+          "text": "Variedad"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ejemplo: • Bourbon. • Typica. • Caturra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Proceso"
+        },
+        {
+          "type": "paragraph",
+          "text": "Puede indicar: • Natural. • Lavado. • Honey. Notas de sabor"
+        },
+        {
+          "type": "paragraph",
+          "text": "Son descripciones utilizadas por expertos para identificar aromas."
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ejemplo: Chocolate, cereza y caramelo\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "No significa que tenga esos ingredientes; significa que recuerda a esos sabores."
+        },
+        {
+          "type": "heading",
+          "text": "3.7 Qué significa café de especialidad El café de especialidad representa una categoría donde se busca la máxima calidad en cada etapa. Incluye: • Cultivo cuidadoso. • Selección de granos. • Procesos controlados. • Tostado especializado. • Preparación precisa. El objetivo no es simplemente producir café, sino crear una experiencia sensorial única."
+        },
+        {
+          "type": "paragraph",
+          "text": "CONSEJO DEL MAESTRO El mejor café es aquel que coincide con tus gustos personales. Si disfrutas sabores suaves y aromáticos, probablemente prefieras un Arábica de tueste medio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si buscas intensidad y fuerza, una mezcla con Robusta puede ser una excelente opción."
+        },
+        {
+          "type": "paragraph",
+          "text": "La clave está en experimentar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "capitulo-09",
+  "documentId": "el-maestro-del-cafe",
+  "order": 14,
+  "title": "Capítulo 9. Técnicas básicas de barista",
+  "type": "chapter",
+  "sourcePages": [
+    34,
+    35
+  ],
+  "pages": [
+    {
+      "page": 34,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Técnicas básicas de barista 9                 “La técnica convierte una receta sencilla en una bebida consistente.”"
+        },
+        {
+          "type": "heading",
+          "text": "9.1 Preparar un espresso perfecto El espresso es la base de muchas bebidas. Un buen espresso debe tener: • Aroma intenso. • Cuerpo equilibrado. • Crema en la superficie. • Sabor concentrado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Factores importantes: • Café fresco. • Molienda correcta. • Cantidad adecuada. • Tiempo de extracción."
+        },
+        {
+          "type": "heading",
+          "text": "9.2 La importancia de la extracción La extracción es el proceso donde el agua obtiene los sabores del café. Una extracción correcta produce equilibrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Subextracción Sucede cuando se extrae poco del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resultado: • Café ácido. • Débil. • Sin profundidad. Sobreextracción Sucede cuando se extrae demasiado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resultado: • Café amargo. • Sabores secos."
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "9.3 Cómo espumar leche correctamente Una buena espuma transforma completamente una bebida. La leche debe crear una textura llamada:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Microespuma Es una espuma fina, brillante y cremosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pasos básicos: 1. Utilizar leche fría. 2. Introducir aire al inicio. 3. Crear movimiento circular."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Calentar sin superar temperaturas excesivas. 5. Golpear suavemente la jarra para eliminar burbujas grandes."
+        },
+        {
+          "type": "heading",
+          "text": "9.4 Temperatura correcta de la leche La temperatura ideal suele estar alrededor de: 60 °C a 65 °C."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si está demasiado caliente: • Pierde dulzor. • Cambia la textura."
+        },
+        {
+          "type": "heading",
+          "text": "9.5 Errores frecuentes • Calentar demasiado la leche. • Crear espuma con burbujas grandes. • No limpiar el vaporizador. • Utilizar café viejo."
+        }
+      ]
+    }
+  ]
+}

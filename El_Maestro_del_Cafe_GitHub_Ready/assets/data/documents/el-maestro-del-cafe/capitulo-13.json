@@ -1,0 +1,295 @@
+{
+  "id": "capitulo-13",
+  "documentId": "el-maestro-del-cafe",
+  "order": 19,
+  "title": "Capítulo 13. Recetas gourmet de café",
+  "type": "chapter",
+  "sourcePages": [
+    57,
+    62
+  ],
+  "pages": [
+    {
+      "page": 57,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Recetas gourmet de café 13                   “Lo gourmet no significa complicado: significa cuidar cada detalle.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "En este capítulo encontrarás recetas estandarizadas para obtener resultados consistentes. Ajusta el dulzor a tu gusto y recuerda que el tamaño de taza puede cambiar la percepción del equilibrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "CÓMO LEER LAS RECETAS Cada ficha incluye rendimiento, tiempo, dificultad y temperatura, seguida de ingredientes medidos, pasos claros y un ajuste práctico de barista."
+        },
+        {
+          "type": "heading",
+          "text": "13.1 Pumpkin Spice Latte Latte especiado con calabaza, canela y nuez moscada."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                        DIFICULTAD                    TEMPERATURA 1 taza de 300 ml               8 min                         Fácil                         60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 180 ml de leche • 25 g de puré de calabaza • 10 ml de jarabe de maple • Canela y nuez moscada PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Calienta el puré con las especias. 02 Añade el maple y el espresso. 03 Texturiza la leche. 04 Vierte e integra. 05 Termina con una pizca de canela."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Usa poca nuez moscada; su aroma puede dominar rápidamente."
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "13.2 White Mocha Espresso con chocolate blanco y leche sedosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                      DIFICULTAD       TEMPERATURA 1 taza de 280 ml                7 min                       Fácil            60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 25 g de chocolate blanco • 170 ml de leche PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Derrite el chocolate con una pequeña parte de la leche. 02 Añade el espresso. 03 Texturiza el resto de la leche. 04 Vierte y mezcla. 05 Sirve sin azúcar adicional."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO El chocolate blanco es muy dulce; una dosis pequeña mantiene el balance."
+        },
+        {
+          "type": "heading",
+          "text": "13.3 Salted Caramel Latte Caramelo, espresso y una pizca de sal para mayor profundidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                      DIFICULTAD       TEMPERATURA 1 taza de 300 ml                7 min                       Fácil            60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 180 ml de leche • 20 ml de salsa de caramelo • 1 pizca pequeña de sal marina PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla el espresso con el caramelo. 02 Añade la sal y prueba. 03 Texturiza la leche. 04 Vierte sobre el café. 05 Termina con un hilo fino de caramelo opcional."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La sal debe realzar el dulzor, no sentirse como sabor principal."
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "13.4 Cinnamon Roll Latte Latte con canela, vainilla y notas de glaseado."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                         TIEMPO                      DIFICULTAD            TEMPERATURA 1 taza de 300 ml              8 min                       Fácil                 60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 180 ml de leche • 10 ml de vainilla • 1/2 cucharadita de canela • 10 ml de leche condensada PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla espresso, vainilla, canela y leche condensada. 02 Texturiza la leche. 03 Vierte lentamente. 04 Integra con un movimiento suave. 05 Decora con una mínima cantidad de canela."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Mezcla bien la canela para evitar que quede acumulada en la superficie."
+        },
+        {
+          "type": "heading",
+          "text": "13.5 Maple Latte Dulzor natural de maple con café de perfil tostado."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                         TIEMPO                      DIFICULTAD            TEMPERATURA 1 taza de 280 ml              6 min                       Fácil                 60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 170 ml de leche • 15 ml de jarabe de maple puro PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Añade el maple al espresso. 02 Mezcla hasta integrar. 03 Texturiza la leche. 04 Vierte sobre el café. 05 Prueba antes de añadir más dulzor."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO El maple puro tiene más aroma que los jarabes saborizados y requiere menos cantidad."
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "13.6 Honey Latte Latte suave endulzado con miel."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                 DIFICULTAD                 TEMPERATURA 1 taza de 280 ml                 6 min                  Fácil                      60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 170 ml de leche • 15 g de miel PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Disuelve la miel en el espresso caliente. 02 Texturiza la leche. 03 Vierte lentamente. 04 Integra la bebida. 05 Sirve inmediatamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La miel combina especialmente bien con cafés de acidez media y notas frutales."
+        },
+        {
+          "type": "heading",
+          "text": "13.7 Lavender Latte Bebida floral y delicada con lavanda de uso culinario."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                 DIFICULTAD                 TEMPERATURA 1 taza de 280 ml                 8 min                  Intermedia                 60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 170 ml de leche • 10 ml de jarabe de lavanda culinaria PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Añade el jarabe al espresso. 02 Prueba la intensidad floral. 03 Texturiza la leche. 04 Vierte e integra. 05 Decora sin añadir flores no comestibles."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La lavanda debe sentirse como aroma secundario; una cantidad excesiva produce sabor jabonoso."
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "13.8 Hazelnut Latte Avellana tostada, espresso y leche cremosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                     DIFICULTAD                     TEMPERATURA 1 taza de 280 ml               6 min                      Fácil                          60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 170 ml de leche • 15 ml de jarabe de avellana PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Mezcla el jarabe con el espresso. 02 Texturiza la leche. 03 Vierte de manera uniforme. 04 Integra sin agitar demasiado. 05 Sirve caliente."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Indica siempre la presencia posible de frutos secos o trazas de alérgenos."
+        },
+        {
+          "type": "heading",
+          "text": "13.9 Irish Cream Coffee Café cremoso con perfil de vainilla y cacao."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                     DIFICULTAD                     TEMPERATURA 1 taza de 250 ml               7 min                      Fácil                          Caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 150 ml de café filtrado • 20 ml de jarabe Irish cream sin alcohol • 40 ml de crema ligera • Cacao opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Prepara el café filtrado. 02 Añade el jarabe y mezcla. 03 Bate ligeramente la crema. 04 Colócala sobre la superficie. 05 Termina con cacao opcional."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Si utilizas licor en lugar de jarabe, sirve únicamente a adultos y reduce el dulzor."
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "13.10 Chocolate Espresso Espresso intenso con chocolate oscuro para una bebida corta y elegante."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                        TIEMPO                     DIFICULTAD                   TEMPERATURA 1 taza de 90 ml              5 min                      Fácil                        Caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 15 g de chocolate oscuro • 10 ml de crema opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Pica finamente el chocolate. 02 Colócalo en una taza precalentada. 03 Extrae el espresso sobre el chocolate. 04 Mezcla hasta emulsionar. 05 Añade una pequeña cantidad de crema si deseas."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO El chocolate con alto porcentaje de cacao conserva mejor la intensidad del café."
+        }
+      ]
+    }
+  ]
+}

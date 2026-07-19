@@ -1,0 +1,120 @@
+{
+  "id": "capitulo-08",
+  "documentId": "el-maestro-del-cafe",
+  "order": 13,
+  "title": "Capítulo 8. Ingredientes esenciales",
+  "type": "chapter",
+  "sourcePages": [
+    31,
+    33
+  ],
+  "pages": [
+    {
+      "page": 31,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Ingredientes esenciales 8                 “Un ingrediente debe complementar el café, nunca esconderlo.”"
+        },
+        {
+          "type": "heading",
+          "text": "8.1 La importancia de los ingredientes Aunque el café es el protagonista principal, las bebidas modernas utilizan diferentes ingredientes que permiten crear sabores, texturas y experiencias únicas. Desde una simple taza de espresso hasta un sofisticado latte gourmet, cada ingrediente cumple una función:"
+        },
+        {
+          "type": "list",
+          "text": "• Aportar dulzor. • Mejorar textura. • Crear aromas. • Equilibrar sabores. • Personalizar la bebida. Un verdadero maestro del café entiende que los ingredientes no deben ocultar el sabor del café, sino complementarlo."
+        },
+        {
+          "type": "heading",
+          "text": "8.2 Tipos de leche La leche es uno de los ingredientes más importantes en bebidas como cappuccino, latte y mocha. Su composición influye directamente en la textura y sabor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leche entera"
+        },
+        {
+          "type": "paragraph",
+          "text": "Es una de las favoritas de los baristas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características: • Mayor cremosidad. • Espuma más estable. • Sabor equilibrado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideal para: • Cappuccino. • Latte. • Flat White. Leche descremada Tiene menos grasa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Produce espuma abundante, pero con una textura menos cremosa."
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Leche deslactosada Es una alternativa para personas sensibles a la lactosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Puede producir buenos resultados dependiendo de la marca."
+        },
+        {
+          "type": "heading",
+          "text": "8.3 Leches vegetales Cada vez son más populares en cafeterías. Leche de avena Una de las favoritas para café."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características: • Cremosa. • Dulzor natural. • Buena textura para latte. Leche de almendra Tiene un sabor más ligero."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aporta notas ligeramente dulces y tostadas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leche de coco Aporta un sabor tropical."
+        },
+        {
+          "type": "paragraph",
+          "text": "Combina muy bien con cafés fríos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leche de soya Tiene buena capacidad para crear espuma."
+        },
+        {
+          "type": "heading",
+          "text": "8.4 Cremas Las cremas pueden aportar una textura más indulgente. Ejemplos: • Crema batida. • Crema de leche. • Half & Half."
+        },
+        {
+          "type": "paragraph",
+          "text": "Son utilizadas especialmente en: • Mocha. • Frappés. • Bebidas de temporada."
+        },
+        {
+          "type": "heading",
+          "text": "8.5 Jarabes y sabores Los jarabes permiten crear bebidas personalizadas. Los más utilizados: • Vainilla. • Caramelo. • Avellana. • Chocolate. • Canela. • Almendra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consejo: Utiliza pequeñas cantidades. El objetivo es complementar el café, no desaparecer su sabor."
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "8.6 Chocolate El chocolate combina perfectamente con el café. Puede utilizarse como: • Cacao en polvo. • Salsa de chocolate. • Chocolate derretido. Es la base del famoso Mocha."
+        },
+        {
+          "type": "heading",
+          "text": "8.7 Especias y complementos Algunos ingredientes pueden elevar una bebida: • Canela. • Nuez moscada. • Cardamomo. • Vainilla. • Miel. Estos ingredientes crean perfiles más complejos y aromáticos."
+        }
+      ]
+    }
+  ]
+}

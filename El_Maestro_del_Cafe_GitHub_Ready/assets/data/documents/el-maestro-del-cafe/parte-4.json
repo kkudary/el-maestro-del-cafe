@@ -1,0 +1,34 @@
+{
+  "id": "parte-4",
+  "documentId": "el-maestro-del-cafe",
+  "order": 20,
+  "title": "Parte IV: Perfeccionamiento",
+  "type": "part",
+  "sourcePages": [
+    63,
+    63
+  ],
+  "pages": [
+    {
+      "page": 63,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "PARTE IV"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfeccionamiento Presentación, conservación y solución práctica de errores."
+        },
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULOS"
+        },
+        {
+          "type": "list",
+          "text": "14 - 16"
+        }
+      ]
+    }
+  ]
+}

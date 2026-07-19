@@ -1,0 +1,46 @@
+{
+  "id": "antes-de-comenzar",
+  "documentId": "el-maestro-del-cafe",
+  "order": 1,
+  "title": "Antes de comenzar",
+  "type": "frontmatter",
+  "sourcePages": [
+    2,
+    2
+  ],
+  "pages": [
+    {
+      "page": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "EDICIÓN REVISADA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes de comenzar Cómo aprovechar esta guía y utilizar sus recetas de forma responsable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cómo utilizar este libro Lee primero los fundamentos y las variables de preparación. Luego practica las recetas comenzando por los clásicos. Pesa tus ingredientes, toma notas y cambia una sola variable cada vez."
+        },
+        {
+          "type": "paragraph",
+          "text": "RUTA RÁPIDA Si ya conoces los fundamentos, ve a la Parte III. Elige una receta, prepara la versión base y utiliza el Ajuste del Maestro para corregir el resultado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Información editorial © 2026 El Maestro del Café. Todos los derechos reservados. Esta edición fue organizada para lectura digital e impresión personal. No se permite su reproducción, distribución o venta no autorizada."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las recomendaciones tienen fines educativos. Verifica alergias e intolerancias antes de servir leche, frutos secos, chocolate o jarabes. Las recetas con alcohol son únicamente para adultos y pueden adaptarse con alternativas sin alcohol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los costos y ahorros son ejemplos orientativos; pueden variar según país, proveedor, equipo e ingredientes."
+        }
+      ]
+    }
+  ]
+}

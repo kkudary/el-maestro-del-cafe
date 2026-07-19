@@ -1,0 +1,362 @@
+{
+  "id": "el-maestro-del-cafe",
+  "slug": "el-maestro-del-cafe",
+  "title": "El Maestro del Café",
+  "subtitle": "Domina el grano, la técnica y 45 recetas para crear bebidas extraordinarias en casa.",
+  "type": "book-course-recipe-guide",
+  "role": "primary",
+  "sourceFile": "El_Maestro_del_Cafe_Edicion_Profesional(1).pdf",
+  "pageCount": 85,
+  "coverImage": "assets/images/cover.webp",
+  "theme": {
+    "primary": "#2b1810",
+    "accent": "#c98a43",
+    "paper": "#f7f1e8"
+  },
+  "sections": [
+    {
+      "id": "antes-de-comenzar",
+      "title": "Antes de comenzar",
+      "type": "frontmatter",
+      "order": 1,
+      "sourcePages": [
+        2,
+        2
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/antes-de-comenzar.json"
+    },
+    {
+      "id": "indice",
+      "title": "Índice",
+      "type": "frontmatter",
+      "order": 2,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/indice.json"
+    },
+    {
+      "id": "introduccion",
+      "title": "Introducción",
+      "type": "introduction",
+      "order": 3,
+      "sourcePages": [
+        5,
+        6
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/introduccion.json"
+    },
+    {
+      "id": "parte-1",
+      "title": "Parte I: Fundamentos del café",
+      "type": "part",
+      "order": 4,
+      "sourcePages": [
+        7,
+        7
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/parte-1.json"
+    },
+    {
+      "id": "capitulo-01",
+      "title": "Capítulo 1. La historia del café",
+      "type": "chapter",
+      "order": 5,
+      "sourcePages": [
+        8,
+        10
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-01.json"
+    },
+    {
+      "id": "capitulo-02",
+      "title": "Capítulo 2. Conociendo el café desde la raíz",
+      "type": "chapter",
+      "order": 6,
+      "sourcePages": [
+        11,
+        14
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-02.json"
+    },
+    {
+      "id": "capitulo-03",
+      "title": "Capítulo 3. Los granos de café",
+      "type": "chapter",
+      "order": 7,
+      "sourcePages": [
+        15,
+        18
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-03.json"
+    },
+    {
+      "id": "capitulo-04",
+      "title": "Capítulo 4. El tostado del café",
+      "type": "chapter",
+      "order": 8,
+      "sourcePages": [
+        19,
+        21
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-04.json"
+    },
+    {
+      "id": "parte-2",
+      "title": "Parte II: Control de la taza",
+      "type": "part",
+      "order": 9,
+      "sourcePages": [
+        22,
+        22
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/parte-2.json"
+    },
+    {
+      "id": "capitulo-05",
+      "title": "Capítulo 5. La molienda perfecta",
+      "type": "chapter",
+      "order": 10,
+      "sourcePages": [
+        23,
+        25
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-05.json"
+    },
+    {
+      "id": "capitulo-06",
+      "title": "Capítulo 6. El agua: el ingrediente olvidado",
+      "type": "chapter",
+      "order": 11,
+      "sourcePages": [
+        26,
+        27
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-06.json"
+    },
+    {
+      "id": "capitulo-07",
+      "title": "Capítulo 7. Equipos para preparar café",
+      "type": "chapter",
+      "order": 12,
+      "sourcePages": [
+        28,
+        30
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-07.json"
+    },
+    {
+      "id": "capitulo-08",
+      "title": "Capítulo 8. Ingredientes esenciales",
+      "type": "chapter",
+      "order": 13,
+      "sourcePages": [
+        31,
+        33
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-08.json"
+    },
+    {
+      "id": "capitulo-09",
+      "title": "Capítulo 9. Técnicas básicas de barista",
+      "type": "chapter",
+      "order": 14,
+      "sourcePages": [
+        34,
+        35
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-09.json"
+    },
+    {
+      "id": "parte-3",
+      "title": "Parte III: Recetario del Maestro",
+      "type": "part",
+      "order": 15,
+      "sourcePages": [
+        36,
+        36
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/parte-3.json"
+    },
+    {
+      "id": "capitulo-10",
+      "title": "Capítulo 10. Recetas clásicas de café",
+      "type": "chapter",
+      "order": 16,
+      "sourcePages": [
+        37,
+        44
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-10.json"
+    },
+    {
+      "id": "capitulo-11",
+      "title": "Capítulo 11. Recetas frías de café",
+      "type": "chapter",
+      "order": 17,
+      "sourcePages": [
+        45,
+        50
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-11.json"
+    },
+    {
+      "id": "capitulo-12",
+      "title": "Capítulo 12. Bebidas virales de café",
+      "type": "chapter",
+      "order": 18,
+      "sourcePages": [
+        51,
+        56
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-12.json"
+    },
+    {
+      "id": "capitulo-13",
+      "title": "Capítulo 13. Recetas gourmet de café",
+      "type": "chapter",
+      "order": 19,
+      "sourcePages": [
+        57,
+        62
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-13.json"
+    },
+    {
+      "id": "parte-4",
+      "title": "Parte IV: Perfeccionamiento",
+      "type": "part",
+      "order": 20,
+      "sourcePages": [
+        63,
+        63
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/parte-4.json"
+    },
+    {
+      "id": "capitulo-14",
+      "title": "Capítulo 14. Latte Art para principiantes",
+      "type": "chapter",
+      "order": 21,
+      "sourcePages": [
+        64,
+        66
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-14.json"
+    },
+    {
+      "id": "capitulo-15",
+      "title": "Capítulo 15. Conservación del café",
+      "type": "chapter",
+      "order": 22,
+      "sourcePages": [
+        67,
+        69
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-15.json"
+    },
+    {
+      "id": "capitulo-16",
+      "title": "Capítulo 16. Los 50 errores más comunes",
+      "type": "chapter",
+      "order": 23,
+      "sourcePages": [
+        70,
+        75
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-16.json"
+    },
+    {
+      "id": "parte-5",
+      "title": "Parte V: Café en casa",
+      "type": "part",
+      "order": 24,
+      "sourcePages": [
+        76,
+        76
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/parte-5.json"
+    },
+    {
+      "id": "capitulo-17",
+      "title": "Capítulo 17. Cómo crear tu estación de café",
+      "type": "chapter",
+      "order": 25,
+      "sourcePages": [
+        77,
+        79
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-17.json"
+    },
+    {
+      "id": "capitulo-18",
+      "title": "Capítulo 18. Cómo ahorrar preparando café en casa",
+      "type": "chapter",
+      "order": 26,
+      "sourcePages": [
+        80,
+        81
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/capitulo-18.json"
+    },
+    {
+      "id": "cierre",
+      "title": "Ahora eres un Maestro del Café",
+      "type": "conclusion",
+      "order": 27,
+      "sourcePages": [
+        82,
+        82
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/cierre.json"
+    },
+    {
+      "id": "glosario",
+      "title": "Glosario esencial",
+      "type": "reference",
+      "order": 28,
+      "sourcePages": [
+        83,
+        83
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/glosario.json"
+    },
+    {
+      "id": "conversiones",
+      "title": "Conversiones rápidas",
+      "type": "reference",
+      "order": 29,
+      "sourcePages": [
+        84,
+        84
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/conversiones.json"
+    },
+    {
+      "id": "indice-recetas",
+      "title": "Índice de 45 recetas",
+      "type": "reference",
+      "order": 30,
+      "sourcePages": [
+        85,
+        85
+      ],
+      "file": "assets/data/documents/el-maestro-del-cafe/indice-recetas.json"
+    }
+  ],
+  "itemCounts": {
+    "parts": 5,
+    "chapters": 18,
+    "recipes": 45,
+    "resolvedErrors": 50,
+    "glossary": 1,
+    "conversionGuide": 1,
+    "appendices": 3
+  },
+  "legalNotices": [
+    "© 2026 El Maestro del Café. Todos los derechos reservados.",
+    "Edición organizada para lectura digital e impresión personal. No se permite reproducción, distribución o venta no autorizada.",
+    "Las recomendaciones tienen fines educativos; deben verificarse alergias e intolerancias. Las recetas con alcohol son únicamente para adultos."
+  ]
+}

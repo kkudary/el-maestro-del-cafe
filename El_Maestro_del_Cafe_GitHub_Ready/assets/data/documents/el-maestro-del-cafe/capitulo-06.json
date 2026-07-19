@@ -1,0 +1,107 @@
+{
+  "id": "capitulo-06",
+  "documentId": "el-maestro-del-cafe",
+  "order": 11,
+  "title": "Capítulo 6. El agua: el ingrediente olvidado",
+  "type": "chapter",
+  "sourcePages": [
+    26,
+    27
+  ],
+  "pages": [
+    {
+      "page": 26,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO El agua: el ingrediente olvidado 6                 “La mayor parte de una taza es agua; su calidad nunca es un detalle menor.”"
+        },
+        {
+          "type": "heading",
+          "text": "6.1 La importancia del agua Cuando preparamos café, muchas personas se enfocan únicamente en elegir buenos granos. Sin embargo, el agua representa la mayor parte de la bebida final."
+        },
+        {
+          "type": "paragraph",
+          "text": "El agua funciona como un elemento de extracción: es la encargada de transportar los sabores y aromas del café hacia la taza."
+        },
+        {
+          "type": "paragraph",
+          "text": "Una mala calidad de agua puede arruinar incluso el mejor café."
+        },
+        {
+          "type": "heading",
+          "text": "6.2 Características de un buen agua para café El agua ideal debe tener un equilibrio adecuado de minerales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Debe evitar: • Exceso de cloro. • Sabores extraños. • Olores desagradables. El agua demasiado pura tampoco siempre es ideal, porque necesita ciertos minerales para extraer correctamente los componentes del café."
+        },
+        {
+          "type": "heading",
+          "text": "6.3 Agua filtrada vs agua del grifo Agua del grifo Puede funcionar dependiendo de la zona. Sin embargo, algunos lugares tienen: • Mucho cloro. • Alta cantidad de minerales. • Sabores que afectan el café. Agua filtrada Generalmente ofrece mejores resultados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Beneficios: • Sabor más limpio. • Menos impurezas. • Mayor consistencia."
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "6.4 Temperatura ideal del agua La temperatura tiene un impacto directo en la extracción."
+        },
+        {
+          "type": "paragraph",
+          "text": "Generalmente, una temperatura adecuada se encuentra alrededor de: 90 °C a 96 °C"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si el agua está demasiado caliente: • Puede extraer sabores amargos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si está demasiado fría: • Puede producir un café débil."
+        },
+        {
+          "type": "heading",
+          "text": "6.5 La proporción café y agua Una regla común para comenzar es: 1 gramo de café por cada 15 a 18 gramos de agua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ejemplo: 20 gramos de café."
+        },
+        {
+          "type": "paragraph",
+          "text": "300 gramos de agua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Después puedes ajustar según tu gusto personal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ejemplo práctico Si tu café está demasiado fuerte y amargo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Puede ser porque: • Usaste demasiada cantidad de café. • La molienda es demasiado fina. • El agua estaba demasiado caliente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Si está débil:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Puede ser porque: • Usaste poca cantidad de café. • La molienda es demasiado gruesa. • La extracción fue muy rápida."
+        },
+        {
+          "type": "paragraph",
+          "text": "CONSEJO DEL MAESTRO 1. El agua. 2. La molienda. 3. La proporción café/agua. Muchas veces pequeños ajustes producen grandes mejoras."
+        }
+      ]
+    }
+  ]
+}

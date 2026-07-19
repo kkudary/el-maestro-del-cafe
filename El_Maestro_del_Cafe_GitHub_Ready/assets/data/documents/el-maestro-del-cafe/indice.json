@@ -1,0 +1,151 @@
+{
+  "id": "indice",
+  "documentId": "el-maestro-del-cafe",
+  "order": 2,
+  "title": "Índice",
+  "type": "frontmatter",
+  "sourcePages": [
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "page": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CONTENIDO"
+        },
+        {
+          "type": "paragraph",
+          "text": "Índice Navega por las cinco partes, los 18 capítulos y los anexos de consulta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes de comenzar                                                                                                            2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Índice                                                                                                                       3"
+        },
+        {
+          "type": "paragraph",
+          "text": "Introducción                                                                                                                 5"
+        },
+        {
+          "type": "heading",
+          "text": "PARTE I: Fundamentos del café                                                                                                7"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 1. La historia del café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 2. Conociendo el café desde la raíz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 3. Los granos de café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 4. El tostado del café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19"
+        },
+        {
+          "type": "heading",
+          "text": "PARTE II: Control de la taza                                                                                               22"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 5. La molienda perfecta . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 6. El agua: el ingrediente olvidado . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 7. Equipos para preparar café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 8. Ingredientes esenciales     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 9. Técnicas básicas de barista     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34"
+        },
+        {
+          "type": "heading",
+          "text": "PARTE III: Recetario del Maestro                                                                                           36"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 10. Recetas clásicas de café     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 11. Recetas frías de café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 12. Bebidas virales de café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 13. Recetas gourmet de café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "PARTE IV: Perfeccionamiento                                                                                              63"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 14. Latte Art para principiantes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 64"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 15. Conservación del café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 67"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 16. Los 50 errores más comunes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 70"
+        },
+        {
+          "type": "heading",
+          "text": "PARTE V: Café en casa                                                                                                    76"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 17. Cómo crear tu estación de café . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 77"
+        },
+        {
+          "type": "heading",
+          "text": "Capítulo 18. Cómo ahorrar preparando café en casa . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ahora eres un Maestro del Café                                                                                           82"
+        },
+        {
+          "type": "paragraph",
+          "text": "Glosario esencial                                                                                                        83"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conversiones rápidas                                                                                                     84"
+        },
+        {
+          "type": "paragraph",
+          "text": "Índice de 45 recetas                                                                                                     85"
+        }
+      ]
+    }
+  ]
+}

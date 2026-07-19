@@ -1,0 +1,34 @@
+{
+  "id": "parte-3",
+  "documentId": "el-maestro-del-cafe",
+  "order": 15,
+  "title": "Parte III: Recetario del Maestro",
+  "type": "part",
+  "sourcePages": [
+    36,
+    36
+  ],
+  "pages": [
+    {
+      "page": 36,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "PARTE III"
+        },
+        {
+          "type": "paragraph",
+          "text": "Recetario del Maestro Cuarenta y cinco bebidas para dominar, adaptar y compartir."
+        },
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULOS"
+        },
+        {
+          "type": "list",
+          "text": "10 - 13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "id": "capitulo-10",
+  "documentId": "el-maestro-del-cafe",
+  "order": 16,
+  "title": "Capítulo 10. Recetas clásicas de café",
+  "type": "chapter",
+  "sourcePages": [
+    37,
+    44
+  ],
+  "pages": [
+    {
+      "page": 37,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Recetas clásicas de café 10                  “Los clásicos enseñan el equilibrio sobre el que se construye todo gran recetario.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "En este capítulo encontrarás recetas estandarizadas para obtener resultados consistentes. Ajusta el dulzor a tu gusto y recuerda que el tamaño de taza puede cambiar la percepción del equilibrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "CÓMO LEER LAS RECETAS Cada ficha incluye rendimiento, tiempo, dificultad y temperatura, seguida de ingredientes medidos, pasos claros y un ajuste práctico de barista."
+        },
+        {
+          "type": "heading",
+          "text": "10.1 Espresso Una extracción corta, intensa y equilibrada que sirve como base para muchas bebidas."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                        DIFICULTAD                    TEMPERATURA 1 taza de 25-30 ml             3 min                         Intermedia                    90-96 °C"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 9 g de café recién molido • Agua filtrada PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Precalienta la máquina, el portafiltro y la taza. 02 Muele fino y coloca 9 g en una canasta individual. 03 Distribuye y compacta de forma nivelada. 04 Extrae 25-30 g de bebida en aproximadamente 25-30 segundos. 05 Sirve inmediatamente y evalúa aroma, dulzor y equilibrio."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Si la bebida sale muy rápido, ajusta un poco más fino; si tarda demasiado, ajusta más grueso."
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "10.2 Espresso doble La versión de referencia en muchas cafeterías modernas: mayor cuerpo y estabilidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                   DIFICULTAD                  TEMPERATURA 1 taza de 36-45 ml              3 min                    Intermedia                  90-96 °C"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 18 g de café recién molido • Agua filtrada PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Precalienta el equipo. 02 Muele fino y dosifica 18 g en la canasta doble. 03 Distribuye y compacta de forma uniforme. 04 Extrae entre 36 y 45 g de bebida en 25-30 segundos. 05 Prueba y ajusta una sola variable a la vez."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Usa la balanza para controlar tanto la dosis seca como el peso final en taza."
+        },
+        {
+          "type": "heading",
+          "text": "10.3 Americano Espresso alargado con agua caliente para una taza suave y aromática."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                   DIFICULTAD                  TEMPERATURA 1 taza de 180-240 ml            4 min                    Fácil                       80-90 °C"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 120-180 ml de agua caliente PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Calienta el agua sin hervirla. 02 Vierte el agua en una taza precalentada. 03 Prepara un espresso doble. 04 Añade el espresso sobre el agua. 05 Sirve sin agitar en exceso."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Agregar el espresso al final ayuda a conservar mejor la crema y los aromas."
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "10.4 Macchiato Espresso marcado con una pequeña cantidad de leche texturizada."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                        TIEMPO                       DIFICULTAD                   TEMPERATURA 1 taza de 60-90 ml           5 min                        Intermedia                   60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso • 20-30 ml de leche fría PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Prepara el espresso. 02 Texturiza una pequeña cantidad de leche hasta obtener microespuma. 03 Golpea suavemente la jarra y gira la leche. 04 Añade una cucharada de microespuma sobre el centro del espresso. 05 Sirve inmediatamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO El café debe seguir siendo protagonista; no conviertas el macchiato en un latte pequeño."
+        },
+        {
+          "type": "heading",
+          "text": "10.5 Cortado Partes similares de espresso y leche para suavizar la intensidad sin perder carácter."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                        TIEMPO                       DIFICULTAD                   TEMPERATURA 1 vaso de 120 ml             5 min                        Intermedia                   60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 50-60 ml de leche fría PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Prepara un espresso doble en un vaso pequeño. 02 Texturiza la leche con muy poco aire. 03 Integra la leche hasta obtener una proporción cercana a 1:1. 04 Evita una capa gruesa de espuma. 05 Sirve de inmediato."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Busca una textura sedosa y baja, distinta de la espuma abundante del cappuccino."
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "10.6 Cappuccino Equilibrio clásico entre espresso, leche y microespuma cremosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                       DIFICULTAD          TEMPERATURA 1 taza de 150-180 ml            6 min                        Intermedia          60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 120 ml de leche fría • Cacao o canela opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Prepara el espresso. 02 Incorpora aire al inicio del vaporizado. 03 Continúa calentando mientras creas un remolino. 04 Integra la leche hasta que quede brillante. 05 Vierte buscando equilibrio entre leche líquida y espuma."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La microespuma correcta parece pintura brillante y no presenta burbujas grandes."
+        },
+        {
+          "type": "heading",
+          "text": "10.7 Latte Bebida suave y cremosa con mayor proporción de leche."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                           TIEMPO                       DIFICULTAD          TEMPERATURA 1 taza de 240-300 ml            6 min                        Fácil               60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 180-220 ml de leche fría PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Prepara el espresso en una taza grande. 02 Texturiza la leche con una capa fina de microespuma. 03 Gira la jarra para mantener la textura integrada. 04 Vierte desde cierta altura al inicio. 05 Acerca la jarra al final para crear un punto blanco o un diseño simple."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Un latte necesita menos aire que un cappuccino y una textura más fluida."
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "10.8 Flat White Café intenso con microespuma fina y una relación mayor de espresso."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                  DIFICULTAD                 TEMPERATURA 1 taza de 160-180 ml           6 min                   Intermedia                 60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 120-140 ml de leche fría PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Prepara el espresso doble. 02 Texturiza la leche incorporando muy poco aire. 03 Mantén un remolino estable. 04 Vierte la leche sedosa sobre el café. 05 Deja una capa de microespuma fina y uniforme."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La diferencia está en la proporción y en una espuma más fina que la del cappuccino."
+        },
+        {
+          "type": "heading",
+          "text": "10.9 Mocha La unión del espresso con chocolate y leche cremosa."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                  DIFICULTAD                 TEMPERATURA 1 taza de 240 ml               7 min                   Fácil                      60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 20 g de chocolate oscuro o salsa de chocolate • 150 ml de leche fría • Cacao opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Coloca el chocolate en la taza. 02 Prepara el espresso sobre el chocolate y mezcla. 03 Texturiza la leche. 04 Vierte lentamente hasta integrar. 05 Termina con cacao si deseas."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Elige chocolate de sabor definido para que la bebida no dependa únicamente del azúcar."
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "10.10 Café Vienés Café intenso coronado con crema batida para un contraste elegante."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                  DIFICULTAD                  TEMPERATURA 1 taza de 150 ml                 5 min                   Fácil                       Caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso doble • 50 ml de crema batida • Cacao opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Prepara el espresso doble. 02 Endulza solo si lo deseas. 03 Coloca la crema batida sin mezclar. 04 Decora con una pequeña cantidad de cacao. 05 Sirve inmediatamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Un café con buen cuerpo equilibra mejor la riqueza de la crema."
+        },
+        {
+          "type": "heading",
+          "text": "10.11 Café Irlandés Café caliente, whisky, azúcar y crema en capas."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                  DIFICULTAD                  TEMPERATURA 1 copa de 200 ml                 7 min                   Intermedia                  Caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 120 ml de café caliente • 40 ml de whisky irlandés • 1 cucharadita de azúcar • 40 ml de crema ligeramente batida PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Calienta una copa resistente al calor. 02 Añade el azúcar y el whisky. 03 Incorpora el café y mezcla. 04 Vierte la crema lentamente sobre el dorso de una cuchara. 05 Sirve sin mezclar las capas."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Es una bebida para adultos. Para una versión sin alcohol, omite el whisky y usa jarabe de Irish cream."
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "10.12 Affogato Postre italiano de helado de vainilla bañado con espresso."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                     DIFICULTAD             TEMPERATURA 1 porción                        4 min                      Fácil                  Contraste frío/caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 bola de helado de vainilla • 1 espresso doble • Chocolate rallado opcional PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Coloca el helado en una copa fría. 02 Prepara el espresso justo antes de servir. 03 Vierte el espresso caliente sobre el helado. 04 Añade chocolate si deseas. 05 Sirve con cuchara inmediatamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO No prepares el espresso con anticipación; el contraste de temperaturas es parte de la experiencia."
+        },
+        {
+          "type": "heading",
+          "text": "10.13 Café Bombón Capas visibles de espresso y leche condensada."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                            TIEMPO                     DIFICULTAD             TEMPERATURA 1 vaso de 90 ml                  4 min                      Fácil                  Caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso • 30 ml de leche condensada PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Vierte la leche condensada en un vaso transparente. 02 Prepara el espresso. 03 Añádelo lentamente sobre la leche condensada. 04 Conserva las capas para presentar. 05 Mezcla antes de beber."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Usa un vaso pequeño para mantener una proporción equilibrada y evitar exceso de dulzor."
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "10.14 Café Cubano Espresso intenso endulzado con una espuma de azúcar característica."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                    DIFICULTAD              TEMPERATURA 2 tazas pequeñas               6 min                     Intermedia              Caliente"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 18 g de café para espresso • 2 cucharaditas de azúcar • Agua filtrada PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Coloca el azúcar en una taza resistente. 02 Inicia la extracción del espresso. 03 Mezcla las primeras gotas con el azúcar hasta crear una crema clara. 04 Añade el resto del espresso. 05 Divide en tazas pequeñas y sirve."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO La espuma se forma con las primeras gotas, que son más concentradas; trabaja rápido."
+        },
+        {
+          "type": "heading",
+          "text": "10.15 Marocchino Espresso italiano con cacao, chocolate y una pequeña capa de leche."
+        },
+        {
+          "type": "paragraph",
+          "text": "RINDE                          TIEMPO                    DIFICULTAD              TEMPERATURA 1 vaso de 90 ml                6 min                     Intermedia              60-65 °C leche"
+        },
+        {
+          "type": "heading",
+          "text": "INGREDIENTES"
+        },
+        {
+          "type": "list",
+          "text": "• 1 espresso • 1 cucharadita de cacao • 10 ml de salsa de chocolate • 30 ml de leche fría PREPARACIÓN"
+        },
+        {
+          "type": "list",
+          "text": "01 Decora el interior del vaso con chocolate. 02 Añade una capa ligera de cacao. 03 Prepara el espresso dentro del vaso. 04 Texturiza la leche y agrega una pequeña cantidad. 05 Termina con cacao tamizado."
+        },
+        {
+          "type": "paragraph",
+          "text": "AJUSTE DEL MAESTRO Mantén las cantidades pequeñas: el Marocchino debe conservar la intensidad del espresso."
+        }
+      ]
+    }
+  ]
+}

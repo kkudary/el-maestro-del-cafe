@@ -1,0 +1,96 @@
+{
+  "id": "capitulo-14",
+  "documentId": "el-maestro-del-cafe",
+  "order": 21,
+  "title": "Capítulo 14. Latte Art para principiantes",
+  "type": "chapter",
+  "sourcePages": [
+    64,
+    66
+  ],
+  "pages": [
+    {
+      "page": 64,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO Latte Art para principiantes 14                  “El Latte Art comienza con una microespuma correcta, no con el dibujo.”"
+        },
+        {
+          "type": "heading",
+          "text": "14.1 ¿Qué es el Latte Art? El Latte Art es la técnica de crear diseños sobre la superficie del café utilizando leche vaporizada. Es una habilidad característica de los baristas profesionales y una de las expresiones más visuales de la cultura cafetera."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los diseños más conocidos son: • Corazón. • Rosetta. • Tulipán. • Cisne."
+        },
+        {
+          "type": "heading",
+          "text": "14.2 La importancia de la leche correcta La base del Latte Art no es únicamente dibujar. El verdadero secreto está en crear una microespuma perfecta."
+        },
+        {
+          "type": "paragraph",
+          "text": "La leche debe ser: • Brillante. • Cremosa. • Sin burbujas grandes. • Con textura similar a pintura líquida."
+        },
+        {
+          "type": "heading",
+          "text": "14.3 Cómo preparar microespuma Ingredientes • Leche fría. • Espresso preparado. Preparación paso a paso Paso 1: Llenar la jarra con leche hasta aproximadamente un tercio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Paso 2: Introducir vapor en la superficie para incorporar aire. Paso 3: Crear un movimiento circular dentro de la jarra. Paso 4: Calentar hasta aproximadamente 60-65 °C. Paso 5: Golpear suavemente la jarra para eliminar burbujas grandes."
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Paso 6: Girar la leche hasta obtener textura brillante."
+        },
+        {
+          "type": "heading",
+          "text": "14.4 Corazón básico El primer diseño para aprender El corazón es el diseño ideal para principiantes. Preparación paso a paso Paso 1: Preparar un espresso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Paso 2: Verter leche lentamente desde cierta altura para mezclar café y leche. Paso 3: Cuando la taza esté casi llena, acercar la jarra a la superficie. Paso 4: Crear un círculo blanco. Paso 5: Mover la jarra hacia adelante para formar la punta del corazón."
+        },
+        {
+          "type": "heading",
+          "text": "CONSEJO DEL MAESTRO"
+        },
+        {
+          "type": "heading",
+          "text": "14.5 Rosetta básica El diseño clásico de cafetería La rosetta requiere más práctica porque necesita controlar el movimiento de la leche. Preparación paso a paso Paso 1: Crear una base uniforme de leche sobre el espresso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Paso 2: Acercar la jarra a la superficie. Paso 3: Mover la jarra de lado a lado creando ondas. Paso 4: Terminar con un movimiento hacia adelante para atravesar el diseño."
+        },
+        {
+          "type": "heading",
+          "text": "CONSEJO DEL MAESTRO"
+        },
+        {
+          "type": "heading",
+          "text": "14.6 Errores comunes en Latte Art • Leche con demasiada espuma. • Burbujas grandes. • Temperatura demasiado alta. • No integrar correctamente la leche. • Intentar diseños avanzados sin dominar lo básico."
+        },
+        {
+          "type": "heading",
+          "text": "14.7 Cómo practicar como un barista La práctica constante es la clave. Recomendaciones: • Practicar primero la textura de leche. • Usar siempre la misma jarra. • Observar la consistencia. • Repetir movimientos simples."
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Resumen de los capítulos En este capítulo aprendiste: • Crear bebidas gourmet de cafetería. • Combinar ingredientes de manera profesional. • Comprender la importancia del equilibrio de sabores. • Preparar microespuma. • Iniciar en el mundo del Latte Art. En los próximos capítulos aprenderás cómo conservar correctamente el café, evitar errores comunes y crear una estación profesional de café en casa."
+        }
+      ]
+    }
+  ]
+}

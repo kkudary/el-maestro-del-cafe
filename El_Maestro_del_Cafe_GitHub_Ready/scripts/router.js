@@ -1,0 +1,1 @@
+export function route(){const h=location.hash||'#/inicio';return h.replace(/^#\//,'').split('/').map(decodeURIComponent)}export function go(path){location.hash='#/'+path}export function onRoute(fn){addEventListener('hashchange',fn)}

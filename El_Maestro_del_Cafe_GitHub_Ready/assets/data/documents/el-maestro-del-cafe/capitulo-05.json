@@ -1,0 +1,148 @@
+{
+  "id": "capitulo-05",
+  "documentId": "el-maestro-del-cafe",
+  "order": 10,
+  "title": "Capítulo 5. La molienda perfecta",
+  "type": "chapter",
+  "sourcePages": [
+    23,
+    25
+  ],
+  "pages": [
+    {
+      "page": 23,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CAPÍTULO La molienda perfecta 5              “Una buena molienda puede mejorar tu café antes de cambiar cualquier equipo.”"
+        },
+        {
+          "type": "heading",
+          "text": "5.1 ¿Por qué la molienda es tan importante? La molienda es uno de los factores más importantes al preparar café. Muchas personas compran un buen café, utilizan una buena cafetera y siguen una receta, pero el resultado final no es el esperado porque la molienda no es adecuada."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando molemos el café, aumentamos la superficie del grano que entra en contacto con el agua. Esto permite extraer los sabores y aromas que se encuentran dentro del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "El objetivo es lograr una extracción equilibrada: • Ni demasiado rápida. • Ni demasiado lenta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Una molienda incorrecta puede provocar: • Café amargo. • Café demasiado débil. • Sabores desagradables. • Falta de aroma."
+        },
+        {
+          "type": "heading",
+          "text": "5.2 Tipos de molienda Existen diferentes niveles de molienda, y cada uno está diseñado para un método específico de preparación. Molienda extra fina Tiene una textura similar al polvo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se utiliza para: • Café turco. • Preparaciones donde el café permanece directamente en contacto con el agua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Características: La extracción ocurre muy rápido debido a que las partículas son muy pequeñas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molienda fina Tiene una textura parecida a la arena fina."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideal para: • Espresso. • Máquinas de café espresso."
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Permite que el agua a presión extraiga los sabores en pocos segundos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molienda media Tiene una textura similar a la sal de mesa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideal para: • Cafeteras de goteo. • Métodos filtrados. • Algunas preparaciones manuales. Es una de las moliendas más utilizadas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molienda gruesa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tiene partículas más grandes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideal para: • Prensa francesa. • Cold Brew. Permite una extracción lenta y equilibrada durante más tiempo."
+        },
+        {
+          "type": "heading",
+          "text": "5.3 Qué molienda usar según cada método Método Molienda recomendada Espresso Fina Cafetera italiana Moka Media-fina"
+        },
+        {
+          "type": "paragraph",
+          "text": "V60 Media Chemex Media-gruesa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prensa francesa Gruesa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cold Brew Gruesa Café turco Extra fina"
+        },
+        {
+          "type": "heading",
+          "text": "5.4 El molinillo: una inversión importante Un buen molinillo puede mejorar considerablemente la calidad del café. Existen dos tipos principales: Molinillo de cuchillas Son económicos y fáciles de encontrar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sin embargo, no siempre producen una molienda uniforme."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto puede provocar una extracción irregular."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molinillo de muelas Son utilizados por profesionales y amantes del café."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tienen la ventaja de triturar el grano de manera más uniforme."
+        },
+        {
+          "type": "paragraph",
+          "text": "Beneficios: • Mejor sabor. • Mayor control. • Resultados consistentes."
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "5.5 Errores comunes con la molienda Usar café molido durante semanas El café pierde rápidamente sus aromas después de ser molido. Utilizar la misma molienda para todo Cada método necesita un tamaño diferente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Moler demasiado fino para una prensa francesa Puede generar un café turbio y con sabores amargos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Moler demasiado grueso para espresso El agua pasará demasiado rápido y el café quedará sin sabor."
+        },
+        {
+          "type": "paragraph",
+          "text": "CONSEJO DEL MAESTRO Un buen grano recién molido puede transformar completamente una taza común en una experiencia extraordinaria."
+        }
+      ]
+    }
+  ]
+}
